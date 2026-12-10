@@ -1,5 +1,5 @@
 {
-  "version": 1.7,
+  "version": 1.8,
   "genres": [
     "Acción",
     "Animado",
@@ -22,6 +22,7 @@
     "Música",
     "Policiaco",
     "Política",
+    "Reality",
     "Robot",
     "Romance",
     "Sin género",
@@ -39,6 +40,7 @@
     "Bélgica",
     "Brazil",
     "Canadá",
+    "Chile",
     "China",
     "Corea del Sur",
     "Cuba",
@@ -66,8 +68,8 @@
     "Suecia",
     "Tailandia",
     "Turquía",
-    "Uruguay",
-    "Uzbekistan"
+    "Uzbekistan",
+    "Vietnan"
   ],
   "languages": [
     "Alemán",
@@ -3788,48 +3790,6 @@
       }
     },
     {
-      "id": "4254bd73-55a4-40cb-a986-fb561499213f",
-      "type": "movie",
-      "name": "Rebelión en la granja",
-      "enName": "Animal Farm",
-      "year": 2026,
-      "rating": 6.4,
-      "sizeGb": 0,
-      "isPremiere": false,
-      "genres": [
-        "Animado",
-        "Comedia",
-        "Drama",
-        "Familiar",
-        "Ciencia Ficción"
-      ],
-      "region": "Reino Unido",
-      "language": "Inglés",
-      "description": "Un grupo de animales de la granja se alzan contra su dueño negligente, soñando con la igualdad y la libertad. Pero a medida que los cerdos toman el control, la revolución se convierte en tiranía, con la verdad reescrita y la disidencia aplastada.",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/6pzI1DIlxwAFffw9OZcG6cr031U.jpg",
-      "cast": [
-        "Seth Rogen",
-        "Gaten Matarazzo",
-        "Steve Buscemi",
-        "Glenn Close",
-        "Laverne Cox"
-      ],
-      "trailers": [
-        "X1b6_699HqY",
-        "NN6J7l6ulYk",
-        "g8wLmj9SiKM"
-      ],
-      "seasons": [],
-      "seasonCount": 1,
-      "episodeCount": 1,
-      "code": "P50",
-      "metadata": {
-        "enriched": true,
-        "translated": true,
-        "genresEnriched": true
-      }
-    },
-    {
       "id": "6e033662-2374-417a-9fef-1c4a39b56828",
       "type": "series",
       "name": "Suspicious Minds",
@@ -4454,28 +4414,29 @@
     {
       "id": "3de7fcca-ccf0-4194-80b3-c6f94c4d542b",
       "type": "movie",
-      "name": "El susurro",
+      "name": "Listeners - The Whispering",
       "enName": "The Whispe",
       "year": 2026,
-      "rating": 6.347,
+      "rating": 6.5,
       "sizeGb": 0,
       "isPremiere": false,
       "genres": [
-        "Terror",
         "Crimen",
         "Drama",
-        "Suspenso"
+        "Misterio",
+        "Suspenso",
+        "Terror"
       ],
-      "region": "Uruguay",
+      "region": "Vietnan",
       "language": "Español",
-      "description": "Cuando su hijo desaparece, un viudo busca ayuda en su padre, un detective retirado que encarceló al asesino en serie ahora vinculado al caso.",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/6UqflU8Qqkz7Dq4swJPqs0ZJjY4.jpg",
+      "description": "Tuong Minh es el psicólogo de una joven escritora que sufre trastorno de ansiedad. Ella se muestra obsesionada por una chica, que está presente en sus libros- Pero durante la terapia, Tuong percibe que la obra de su paciente no se trata de ficción. Son sus recuerdos más dolorosos.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/kIyx882ZdifmJJADzoZzrVYuAwV.jpg",
       "cast": [
-        "Adam Scott",
-        "Robert De Niro",
-        "Michelle Monaghan",
-        "Acston Luca Porto",
-        "Michael Keaton"
+        "Quang Sự",
+        "Oanh Kiều",
+        "Phạm Quỳnh Anh",
+        "Quốc Cường",
+        "Lý Hồng Ân"
       ],
       "trailers": [
         "ZHRR-1CKYIQ"
@@ -4487,7 +4448,8 @@
       "metadata": {
         "enriched": true,
         "translated": true,
-        "genresEnriched": true
+        "genresEnriched": true,
+        "titlesChecked": true
       }
     },
     {
@@ -11465,43 +11427,6 @@
       }
     },
     {
-      "id": "45fab961-94db-42c5-a3c6-7fc74b72f880",
-      "type": "movie",
-      "name": "Paradox Effect",
-      "enName": "Efecto Paradoja",
-      "year": 2024,
-      "rating": 5.606,
-      "sizeGb": 0,
-      "isPremiere": false,
-      "genres": [
-        "Acción",
-        "Suspenso"
-      ],
-      "region": "Estados Unidos",
-      "language": "Inglés",
-      "description": "Una mujer inocente es obligada a enfrentarse a un peligroso capo que ha secuestrado a su hija pequeña y la está reteniendo a cambio de un rescate. Se une a un agente de Interpol corrupto, cuyo hijo también está siendo retenido como rehén, para robar a varias bandas y recaudar el rescate para salvar a sus hijos. Juntos tienen una hora para salvar a sus familias del enojo del granuja.",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/koJFEW997sLjpu4e7wmFioA2mhL.jpg",
-      "cast": [
-        "Olga Kurylenko",
-        "Harvey Keitel",
-        "Oliver Trevena",
-        "Alice Astons",
-        "Talia Asseraf"
-      ],
-      "trailers": [
-        "vDHccD_L6Wk"
-      ],
-      "seasons": [],
-      "seasonCount": 1,
-      "episodeCount": 1,
-      "code": "P193",
-      "metadata": {
-        "enriched": true,
-        "translated": true,
-        "genresEnriched": true
-      }
-    },
-    {
       "id": "ed380c31-4ca0-4622-b125-86b6aeb31887",
       "type": "movie",
       "name": "Sisu",
@@ -13066,30 +12991,30 @@
       "name": "Plakton the movie",
       "enName": "Bob esponja",
       "year": 2025,
-      "rating": 6.788,
+      "rating": 6.6,
       "sizeGb": 0,
       "isPremiere": false,
       "genres": [
         "Animado",
         "Aventura",
+        "Ciencia Ficción",
         "Comedia",
         "Familiar",
         "Fantasía"
       ],
       "region": "Estados Unidos",
       "language": "Inglés",
-      "description": "Desesperado por ser un tipo grande, SpongeBob se lanza a probar su valentía ante Mr. Krabs siguiendo al misterioso pirata fantasma, The Flying Dutchman, en una aventura marinera que lo lleva a las profundidades más profundas del abismo marino, donde ningún Sponge ha ido antes.",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/xJnOMMsFASxNiFnG7v3TNIQ3ife.jpg",
+      "description": "La complicada historia de amor de Plankton con su esposa computarizada Karen se complica cuando ella decide destruir el mundo sin él.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/fCvwQJVcbjNub2PiKzZmQXR7i1I.jpg",
       "cast": [
+        "Mr. Lawrence",
+        "Jill Talley",
         "Tom Kenny",
-        "Mark Hamill",
-        "Clancy Brown",
         "Bill Fagerbakke",
         "Rodger Bumpass"
       ],
       "trailers": [
-        "wS3mgDtELaU",
-        "XdPt8QWTypI"
+        "wr1ba_qxc1U"
       ],
       "seasons": [],
       "seasonCount": 1,
@@ -26007,31 +25932,33 @@
     {
       "id": "b0a4bbd4-9913-4836-acbd-4ed3292b4f41",
       "type": "movie",
-      "name": "Risen",
-      "enName": "La invasión",
+      "name": "Rabbids - La Invasion",
+      "enName": "Rabbids, la invasión: Especial Misión a Marte",
       "year": 2021,
-      "rating": 4.968,
+      "rating": 6.9,
       "sizeGb": 0,
       "isPremiere": false,
       "genres": [
+        "Animado",
         "Ciencia Ficción",
+        "Comedia",
         "Drama",
         "Suspenso",
         "Terror"
       ],
-      "region": "Australia",
+      "region": "Francia",
       "language": "Inglés",
-      "description": "Un meteorito cae en un pequeño pueblo, el aire se contamina y la gente empieza a morir. Lauren, una astrobióloga, es contratada para encontrar respuestas y resolver la crisis. En el lugar del impacto del meteorito, un árbol gigantesco está liberando esporas tóxicas, lo que hace sospechar que ha sido colocado allí para crear en la Tierra un entorno habitable para habitantes de otro mundo.",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/4RpEPkJ6osoSNOMZy5F7MS5L551.jpg",
+      "description": "Podrían haber enviado robots, pero mandaron rabbids en su lugar. Un equipo muy peculiar emprende una alocada misión a Marte durante la que nada sale como estaba previsto. Telefilm especial de la serie \"Rabbids, la Invasión\".",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/7arpOTIATZAcSzTLWhYyyGPGf5v.jpg",
       "cast": [
-        "Nicole Schalmo",
-        "Ken Welsh",
-        "Jack Campbell",
-        "Caroline McQuade",
-        "Kenneth Trujillo"
+        "Damien Laquet",
+        "Féodor Atkine",
+        "Marc Duquenoy",
+        "Cécile Djunga",
+        "Xavier Fagnon"
       ],
       "trailers": [
-        "gyb2wGcgxEM"
+        "4cTOGxdHUXQ"
       ],
       "seasons": [],
       "seasonCount": 1,
@@ -30181,40 +30108,6 @@
       }
     },
     {
-      "id": "58639ef0-2321-44d4-a22c-d438c146b086",
-      "type": "series",
-      "name": "Black Doves",
-      "enName": "Palomas negras",
-      "year": 2024,
-      "rating": 7.03,
-      "sizeGb": 0,
-      "isPremiere": false,
-      "genres": [
-        "Acción",
-        "Aventura",
-        "Crimen",
-        "Misterio"
-      ],
-      "region": "Reino Unido",
-      "language": "Español",
-      "description": "Cuando asesinan a su amante, una espía que lleva una doble vida como la esposa de un político acude a un viejo amigo para descubrir la verdad y vengarse.",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/nK6TdQUyGSQZ5ZFIV5ghWPqTvfP.jpg",
-      "cast": [],
-      "trailers": [
-        "Qfbnz254yUE"
-      ],
-      "seasons": [],
-      "seasonCount": 2,
-      "episodeCount": 12,
-      "code": "S156",
-      "metadata": {
-        "enriched": true,
-        "translated": true,
-        "genresEnriched": true,
-        "titlesChecked": true
-      }
-    },
-    {
       "id": "cbf5c2a7-fa7c-4153-8394-849a78542f2b",
       "type": "movie",
       "name": "The Uprising",
@@ -32011,44 +31904,6 @@
       }
     },
     {
-      "id": "67f31985-5fa1-4c55-9473-59befd1490e5",
-      "type": "movie",
-      "name": "Stuber Express",
-      "enName": "Locos al volante",
-      "year": 2019,
-      "rating": 6.587,
-      "sizeGb": 0,
-      "isPremiere": false,
-      "genres": [
-        "Acción",
-        "Comedia"
-      ],
-      "region": "Estados Unidos",
-      "language": "Español",
-      "description": "La vida de un apacible conductor de Uber, Stu (Kumail Nanjiani), cambia repentinamente cuando se sube a su vehículo un pasajero (Dave Bautista) que resulta ser un policía que sigue la pista a un brutal asesino. Stu se ve obligado a luchar por salvar la vida, protagonizando una misión en la que nunca pidió participar, y cuyo principal objetivo tiene claro desde que descubre lo que está sucediendo: obtener las cinco estrellas de calificación en este movido viaje.",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/3SCb7NfYOrKNMnfCn0LjOPQEVgb.jpg",
-      "cast": [
-        "Dave Bautista",
-        "Kumail Nanjiani",
-        "Mira Sorvino",
-        "Natalie Morales",
-        "Iko Uwais"
-      ],
-      "trailers": [
-        "JIx2dg52Eiw"
-      ],
-      "seasons": [],
-      "seasonCount": 1,
-      "episodeCount": 1,
-      "code": "P699",
-      "metadata": {
-        "enriched": true,
-        "translated": true,
-        "genresEnriched": true,
-        "titlesChecked": true
-      }
-    },
-    {
       "id": "98b7a57c-70ef-4b23-bb2c-c632668d2bb5",
       "type": "movie",
       "name": "The lord of the Rings - The war of the Rohirrim",
@@ -32237,45 +32092,6 @@
       "seasonCount": 1,
       "episodeCount": 1,
       "code": "P702",
-      "metadata": {
-        "enriched": true,
-        "translated": true,
-        "genresEnriched": true,
-        "titlesChecked": true
-      }
-    },
-    {
-      "id": "ede84e45-eec9-45aa-9010-ff1b8cc361a6",
-      "type": "movie",
-      "name": "Captive State",
-      "enName": "Nación cautiva",
-      "year": 2019,
-      "rating": 5.7,
-      "sizeGb": 0,
-      "isPremiere": false,
-      "genres": [
-        "Aventura",
-        "Ciencia Ficción",
-        "Suspenso"
-      ],
-      "region": "Estados Unidos",
-      "language": "Español",
-      "description": "En un barrio de Chicago, casi una década después de una ocupación por una fuerza extraterrestre, 'Nación cautiva' explora las vidas de ambos lados del conflicto: los colaboracionistas y los disidentes. Hace 10 años, los aliens arrebataron el planeta a los humanos. Hoy, un grupo de rebeldes intentará comenzar a recuperarlo.",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/5yM3xePGxx3vc0bEqvOdZnywjYC.jpg",
-      "cast": [
-        "John Goodman",
-        "Ashton Sanders",
-        "Jonathan Majors",
-        "Vera Farmiga",
-        "Kevin Dunn"
-      ],
-      "trailers": [
-        "govmL4T_4IU"
-      ],
-      "seasons": [],
-      "seasonCount": 1,
-      "episodeCount": 1,
-      "code": "P703",
       "metadata": {
         "enriched": true,
         "translated": true,
@@ -32476,45 +32292,6 @@
         "enriched": true,
         "translated": true,
         "genresEnriched": true
-      }
-    },
-    {
-      "id": "518fba9b-1deb-4461-a102-c0d45776a422",
-      "type": "movie",
-      "name": "V/H/S/Mixtape",
-      "enName": "V/H/S/Mixtape",
-      "year": 2026,
-      "rating": 3.4,
-      "sizeGb": 0,
-      "isPremiere": false,
-      "genres": [
-        "Música",
-        "Suspenso",
-        "Terror"
-      ],
-      "region": "Estados Unidos",
-      "language": "Español",
-      "description": "Película episódica de la serie VHS con temática musical.",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/uS8yoiA6NfsuYeOTbVfpem8Ib9.jpg",
-      "cast": [
-        "Mike Derks",
-        "Michael Bishop",
-        "Brad Roberts",
-        "Casey Orr",
-        "Bob Gorman"
-      ],
-      "trailers": [
-        "sGy4E5D02-U"
-      ],
-      "seasons": [],
-      "seasonCount": 1,
-      "episodeCount": 1,
-      "code": "P709",
-      "metadata": {
-        "enriched": true,
-        "translated": true,
-        "genresEnriched": true,
-        "titlesChecked": true
       }
     },
     {
@@ -33489,7 +33266,7 @@
       "type": "movie",
       "name": "The Storm",
       "enName": "La tormenta",
-      "year": null,
+      "year": 2026,
       "rating": 0,
       "sizeGb": 0,
       "isPremiere": false,
@@ -33497,7 +33274,6 @@
         "Comedia",
         "Desastres",
         "Drama",
-        "Sin género",
         "Tornado"
       ],
       "region": "Suecia",
@@ -33687,7 +33463,7 @@
       ],
       "region": "Desconocido",
       "language": "Español",
-      "description": "",
+      "description": "“Tras la huella” es una serie policiaca cubana emitida por Cubavisión, dirigida por Jesús Cabrera y protagonizada por Roberto Perdomo, Maikel Amelia Reyes y Omar Alí; cada capítulo presenta un caso real investigado por la Policía Técnica Investigativa (PTI).",
       "imageUrl": "https://pics.filmaffinity.com/tras_la_huella-668396395-large.jpg",
       "cast": [],
       "trailers": [],
@@ -34755,6 +34531,2375 @@
       "seasonCount": 1,
       "episodeCount": 1,
       "code": "P759",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "31429edf-a2cb-43a7-abe8-e240a20c28b1",
+      "type": "movie",
+      "name": "¿Qué culpa tiene el karma?",
+      "enName": "¿Qué culpa tiene el karma?",
+      "year": 2022,
+      "rating": 6.9,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "region": "México",
+      "language": "Español",
+      "description": "Las tribulaciones de Sara, una diseñadora de moda frustrada que culpa al karma de su mala suerte. El destino la pondrá cara a cara con su hermana Lucy, que disfruta de muy distinta suerte, y en una serie de acontecimientos y reencuentros que la llevarán a tomar una radical decisión.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/37kl496Ucx2m0iq2r0keLPQKjR0.jpg",
+      "cast": [
+        "Aislinn Derbez",
+        "Renata Notni",
+        "Carmen Madrid",
+        "Giuseppe Gamba"
+      ],
+      "trailers": [
+        "iuqjSNr36j8"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P760",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "d2ee60f1-73f4-49e8-bfc6-891d5fe8dc25",
+      "type": "movie",
+      "name": "9 Lunas",
+      "enName": "9 lunas",
+      "year": 2026,
+      "rating": 6.8,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia"
+      ],
+      "region": "España",
+      "language": "Español",
+      "description": "Ángel es un joven y atractivo entrenador personal al que le sonríe la vida. Tras un año sabático, acaba de ser contratado por el mejor gimnasio de la ciudad, y todo parece ir sobre ruedas. Pero su mundo da un vuelco cuando empieza a sentirse mal, acude al hospital y recibe una noticia inesperada: está embarazado. Y es que, en realidad, Ángel es un hombre trans al que sólo le faltaba un último paso para completar su transición y ahora deberá enfrentarse a una decisión que pondrá a prueba su identidad, sus sueños y la forma en que entiende su propia masculinidad.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/ogmGsRSr9kZ2ALXiHJaxMGxpMrb.jpg",
+      "cast": [
+        "Zack Gómez-Rolls",
+        "Sara Sálamo",
+        "Jorge Sanz",
+        "María León",
+        "Kiti Mánver"
+      ],
+      "trailers": [
+        "dPp0bd7MqZI"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P761",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "9800e2e0-2471-454f-ad41-649e78fc8960",
+      "type": "movie",
+      "name": "Allen",
+      "enName": "Allen",
+      "year": 2026,
+      "rating": 6.5,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Aventura",
+        "Ciencia Ficción",
+        "Comedia"
+      ],
+      "region": "Australia",
+      "language": "Español",
+      "description": "Veinte años después de su encuentro con un alienígena, Petey aún no ha conseguido pasar página. Ahora, su viejo amigo ha vuelto, y el motivo es tan complicado como inesperado.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg",
+      "cast": [
+        "T.J. Power",
+        "Charlotte Nicdao",
+        "Josh Helman",
+        "Emily Barclay",
+        "Benedict Hardie"
+      ],
+      "trailers": [
+        "lDb-wna7GbI"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P762",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "98da5058-9d8e-4b6f-8e73-daa8b0d1faa3",
+      "type": "movie",
+      "name": "Apocalipsis Z - El principio del fin",
+      "enName": "Apocalipsis Z: el principio del fin",
+      "year": 2024,
+      "rating": 6.758,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Drama",
+        "Terror"
+      ],
+      "region": "España",
+      "language": "Español",
+      "description": "Cuando una especie de rabia que transforma a la gente en criaturas agresivas se extiende por el planeta, Manel se aísla en casa con su gato, recurriendo a su ingenio para sobrevivir; pero pronto deberán salir a buscar comida, por tierra y por mar, sorteando muchos peligros.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/jaBToJ1DZcwn5wOsQeLOXFVlBLn.jpg",
+      "cast": [
+        "Francisco Ortiz",
+        "José María Yázpik",
+        "Berta Vázquez",
+        "Iria del Río",
+        "Marta Poveda"
+      ],
+      "trailers": [
+        "nH76THmb-Kw"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P763",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "6394e197-eed1-4fd8-b408-af204372d187",
+      "type": "movie",
+      "name": "Apocalipsis Z - Nuevo Mundo",
+      "enName": "Apocalipsis Z: Nuevo mundo",
+      "year": 2026,
+      "rating": 6.149,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Suspenso",
+        "Terror"
+      ],
+      "region": "España",
+      "language": "Español",
+      "description": "Tras el brote del virus TSJ, las Islas Canarias son el último refugio de Europa. Cuando una misión viaja a Madrid en busca de suministros, Roberto se une al equipo con dudosas intenciones. Rodeados de infectados y lealtades divididas, deberán luchar por sobrevivir mientras afrontan un dilema moral: salvarse a sí mismos o arriesgarlo todo por lo que queda de humanidad.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/pS2R3DEiucuizVkKP80qzdO97TE.jpg",
+      "cast": [
+        "Carlos Alcaide",
+        "Julia Martínez",
+        "José María Yázpik",
+        "Mónica López",
+        "Tamara Casellas"
+      ],
+      "trailers": [
+        "mOSlem4qjGA"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P764",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "273ceb2c-fabe-4d55-8c94-28336f75b5e5",
+      "type": "movie",
+      "name": "Arco",
+      "enName": "Arco",
+      "year": 2025,
+      "rating": 7.523,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Aventura",
+        "Ciencia Ficción",
+        "Familiar"
+      ],
+      "region": "Francia",
+      "language": "Español",
+      "description": "En el año 2075, Iris, una niña de 10 años, ve caer del cielo a un misterioso niño con un traje de arcoíris. Es Arco. Iris lo acogerá y lo ayudará por todos los medios posibles a volver a su hogar.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/vCqsvMoCAZOiIiwDOTxzvaMrvcK.jpg",
+      "cast": [
+        "Margot Ringard Oldra",
+        "Oscar Tresanini",
+        "Nathanaël Perrot",
+        "Alma Jodorowsky",
+        "Swann Arlaud"
+      ],
+      "trailers": [
+        "tLOvKw3S_YY"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P765",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "b99f3002-10a7-4ec4-97e9-b36f350cb271",
+      "type": "movie",
+      "name": "Colony",
+      "enName": "Zona cero",
+      "year": 2026,
+      "rating": 8.2,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Ciencia Ficción",
+        "Terror"
+      ],
+      "region": "Corea del Sur",
+      "language": "Español",
+      "description": "El profesor Se-jeong es arrojado a una pesadilla cuando un  virus en rápida mutación se libera durante una conferencia de  biotecnología, lo que lleva a las autoridades a sellar las  instalaciones. Atrapado dentro sin escapatoria, Se-jeong, junto a un  pequeño grupo de supervivientes, debe luchar por mantenerse con vida  mientras los infectados sufren transformaciones horribles.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/xGgRmpAVe1jmkZp5Z3SS4cKeMvp.jpg",
+      "cast": [
+        "전지현",
+        "구교환",
+        "지창욱",
+        "김신록",
+        "신현빈"
+      ],
+      "trailers": [
+        "Khht_dVP09M"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P766",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "adb49e8a-97a4-4947-a5cf-38fe97ba4a11",
+      "type": "movie",
+      "name": "El Deshielo",
+      "enName": "El deshielo",
+      "year": 2026,
+      "rating": 6.8,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Drama",
+        "Misterio",
+        "Suspenso"
+      ],
+      "region": "Chile",
+      "language": "Español",
+      "description": "Chile, 1992. Los padres de Inés, una niña de nueve años, están de viaje de negocios y la dejan al cuidado de sus abuelos, dueños de un hotel a los pies de una estación de esquí. Inés entabla amistad con Hanna, una joven esquiadora europea que ha llegado a Chile para entrenar. Una noche, Hanna desaparece. La búsqueda sacará a la luz una serie de situaciones ocultas.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/sLP4vn5MHnumTozQ699X8vtCOgC.jpg",
+      "cast": [
+        "Maya O’Rourke",
+        "Maia Domagala",
+        "Saskia Rosendahl",
+        "Jakub Gierszał",
+        "Paulina Urrutia"
+      ],
+      "trailers": [
+        "KVAOgph9kIs"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P767",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "4dca8993-22ce-47a5-ab2b-9e0bd5a029cf",
+      "type": "movie",
+      "name": "Padre de familia - Happy Hell -o- Ween",
+      "enName": "Family Guy Happy Hell-o-ween",
+      "year": 2026,
+      "rating": 7.2,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Comedia",
+        "Terror"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Brian y Stewie acaban en el infierno tras 24 temporadas de mal comportamiento y terminan al mando cuando consiguen sacar de quicio incluso al mismísimo diablo.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/v4zLBCh6Gl8H4HI2rOBy0WN1qVz.jpg",
+      "cast": [
+        "Seth MacFarlane",
+        "Kieran Culkin",
+        "Alex Borstein",
+        "Seth Green",
+        "Mila Kunis"
+      ],
+      "trailers": [
+        "YdKNAsxbkO4"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P768",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "2bc581b4-69de-4152-90a8-1734295d6389",
+      "type": "movie",
+      "name": "Forgotten Island",
+      "enName": "La isla olvidada",
+      "year": 2026,
+      "rating": 8.025,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Aventura",
+        "Comedia",
+        "Familiar",
+        "Fantasía"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Dos amigas se quedan varadas en el místico mundo de Nakali, donde su único escape podría costarles su vida compartida de recuerdos.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/s6zlUeVNSZcIFt0nBLGdrDbBMMH.jpg",
+      "cast": [
+        "H.E.R.",
+        "Liza Soberano",
+        "Dave Franco",
+        "Jenny Slate",
+        "Manny Jacinto"
+      ],
+      "trailers": [
+        "uW2uWXiBpIs"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P769",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "72641cfa-2b40-45ee-aaac-58e5d7bc57f9",
+      "type": "movie",
+      "name": "Cuenta atrás - Zona de riesgo",
+      "enName": "Fuze",
+      "year": 2025,
+      "rating": 7.119,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspenso"
+      ],
+      "region": "Reino Unido",
+      "language": "Español",
+      "description": "Unos obreros de la construcción encuentran una bomba de la Segunda Guerra Mundial sin explotar en pleno centro de Londres, lo que les obliga a evacuar la ciudad para salvar a la multitud de transeúntes inocentes que se encuentran en las inmediaciones. Unos ladrones oportunistas aprovecharán el caos para llevar a cabo un elaborado atraco.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/uYxoJ6ilSjdG4CEBoMohHFyC0FX.jpg",
+      "cast": [
+        "Aaron Taylor-Johnson",
+        "Theo James",
+        "Gugu Mbatha-Raw",
+        "Elham Ehsas",
+        "Sam Worthington"
+      ],
+      "trailers": [
+        "fWlxhCNulhM"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P770",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "648456a1-d32c-4f81-b733-43c6d8b1c7ec",
+      "type": "movie",
+      "name": "Heartland",
+      "enName": "Heartland",
+      "year": 2026,
+      "rating": 6.164,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Misterio",
+        "Suspenso"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "La antigua estrella del country Misty Jones sale de su retiro de 20 años para investigar la desaparición de su sobrina, Charlie Heart, una prometedora cantante, y acaba enfrentándose tanto a su propio pasado como al lado más turbio de Nashville. Su búsqueda la lleva a descubrir una ciudad donde nadie, ni siquiera ella, es quien parece ser.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg",
+      "cast": [
+        "Jessica Chastain",
+        "Carter Faith",
+        "Ross Lynch",
+        "John Hawkes",
+        "Garrett Hedlund"
+      ],
+      "trailers": [
+        "8vebvZ9Q7_o"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P771",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "2f5292ab-9af6-4374-833d-fbee072e401c",
+      "type": "movie",
+      "name": "Insidious - Out of the Further",
+      "enName": "Insidious: Fuera del más allá",
+      "year": 2026,
+      "rating": 7.6,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Suspenso",
+        "Terror"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "La saga de terror vuelve a sus raíces sobrenaturales. Una nueva protagonista se enfrenta a misteriosas apariciones que van mucho más allá de los fenómenos de embrujamiento clásicos. El mal encuentra nuevos caminos en la realidad. Un trío de acechadores se infiltra en un tranquilo suburbio obligando a una nueva familia a entrar en el plano astral, donde descubren una aterradora verdad: el Más Allá está sangrando en el mundo real",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/uIMddTcnM9P6PrJiDjsXIeYp902.jpg",
+      "cast": [
+        "Amelia Eve",
+        "Island Austin",
+        "Brandon Perea",
+        "Lin Shaye",
+        "Maisie Richardson-Sellers"
+      ],
+      "trailers": [
+        "qAv9sb9DmJQ"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P772",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "bbb63ff0-1ed1-4e80-85ca-85a37eca54e4",
+      "type": "movie",
+      "name": "La bola negra",
+      "enName": "La bola negra",
+      "year": 2026,
+      "rating": 7.889,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Drama",
+        "Guerra"
+      ],
+      "region": "España",
+      "language": "Español",
+      "description": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+      "cast": [
+        "Guitarricadelafuente",
+        "Miguel Bernardeau",
+        "Carlos González",
+        "Milo Quifes",
+        "Lola Dueñas"
+      ],
+      "trailers": [
+        "9NNU-vSeOB0"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P773",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "2b006661-048f-4f8f-a729-8634ffc80264",
+      "type": "movie",
+      "name": "Masterplan",
+      "enName": "Masterplan",
+      "year": 2026,
+      "rating": 6.7,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Suspenso"
+      ],
+      "region": "Francia",
+      "language": "Español",
+      "description": "Un legendario ladrón se propone robar la Mona Lisa y recluta a dos jóvenes para que le ayuden: Chiara, una experta en cibercrimen italiana, y Jay, un especialista en explosivos francés. Más tarde, les confiesa que es el padre de ambos. Tras una caótica reunión, los miembros de esta nueva familia deben aprender a trabajar juntos y a no matarse entre ellos para completar con éxito el robo del siglo.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/pLLvKhqTngUispTyDofvoEDKrxa.jpg",
+      "cast": [
+        "Stanley Tucci",
+        "Simona Tabasco",
+        "Victor Belmondo",
+        "מארק איווניר",
+        "Philippe Uchan"
+      ],
+      "trailers": [
+        "Ml6r8u5b9vM"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P774",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "26a839ed-5c07-4d0b-9606-50b4e0305708",
+      "type": "movie",
+      "name": "Matchbox - The movie",
+      "enName": "Matchbox: La película",
+      "year": 2026,
+      "rating": 7.471,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Comedia"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Varios amigos de la infancia se reúnen y el reencuentro se sale de madre cuando acaban metidos en un peligroso complot internacional y se ven obligados a salvar el mundo.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/ev2GnYar3LUyui8sOu4gqeMXvLi.jpg",
+      "cast": [
+        "John Cena",
+        "Jessica Biel",
+        "Arturo Castro",
+        "Sam Richardson",
+        "Teyonah Parris"
+      ],
+      "trailers": [
+        "4x2ZfYax9io"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P775",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "8bb55edc-ec2f-4096-9366-213c7aa0c181",
+      "type": "movie",
+      "name": "Othet Mommy",
+      "enName": "La otra madre",
+      "year": 2026,
+      "rating": 6.539,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Terror"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Bela, una niña de ocho años que vive en un hogar con problemas matrimoniales, enfrenta a una entidad siniestra que sale de su armario. La presencia, a quien llama «otra mamá», se vuelve cada vez más amenazante para ella y su familia.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/USCOKXrHBCeeK96qXmS0NyDHYL.jpg",
+      "cast": [
+        "Jessica Chastain",
+        "Jay Duplass",
+        "Arabella Olivia Clark",
+        "Karen Allen",
+        "Arian Moayed"
+      ],
+      "trailers": [
+        "ocV7K_B67lQ"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P776",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "27900eb1-e8b2-4a88-931f-bb0f6b917eec",
+      "type": "movie",
+      "name": "Surviving Hurricane Otis",
+      "enName": "Contra el huracán",
+      "year": 2026,
+      "rating": 7.42,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Drama"
+      ],
+      "region": "México",
+      "language": "Español",
+      "description": "En medio del mar, Wirpul y su hermanastro Candi luchan por sobrevivir cuando una inesperada tormenta se convierte en el huracán Otis, de categoría 5, frente a las costas de Acapulco.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/lFaMt4I8LiQAGW9Rb5gfGFXbvOY.jpg",
+      "cast": [
+        "Benny Emmanuel",
+        "Kristyan Ferrer",
+        "Mónica del Carmen",
+        "Mónica Jiménez",
+        "Andrew Leland Rogers"
+      ],
+      "trailers": [
+        "qC0HZLUXRXw"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P777",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "4ebd134c-a901-47c6-b89a-fe280fa7d195",
+      "type": "movie",
+      "name": "Tadeo Jones y la lámpara maravillosa",
+      "enName": "Tad and the Magic Lamp",
+      "year": 2026,
+      "rating": 8.309,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Comedia",
+        "Familiar"
+      ],
+      "region": "España",
+      "language": "Español",
+      "description": "Tadeo y Sara son ahora padres de Olimpia (Oli), una adorable e intrépida niña de dos años. Y Momia no lleva nada bien haber dejado de ser el centro de atención. Mientras están de vacaciones en Londres, Sara sigue la pista hacia un objeto único: la lámpara maravillosa de Las mil y una noches. Y Momia, presa de los celos, pide un deseo: viajar en el tiempo hasta el momento en que era joven y todos le querían. Tadeo y Sara tienen que unir fuerzas para evitar que Momia cambie el curso de la historia y traer al grupo (Jeff, Belzoni y Ramona incluidos) de vuelta a casa, a su época. Esta nueva aventura los llevará a cruzar el Océano Atlántico desde Perú hasta Grecia, y de allí a lo más profundo de Oriente Medio, hasta la misma cueva de Ali Babá y los cuarenta ladrones.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/h1o41jo5iNvuyQLw5m1ZWGXJ9bj.jpg",
+      "cast": [
+        "Óscar Barberán",
+        "Michelle Jenner",
+        "Luis Posada",
+        "Joseph Balderrama",
+        "Trevor White"
+      ],
+      "trailers": [
+        "a7IDTIIFNSo"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P778",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "60f990d1-272f-44bf-9a7e-705c835f3a1e",
+      "type": "movie",
+      "name": "The dog stars",
+      "enName": "La constelación del perro",
+      "year": 2026,
+      "rating": 7.158,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Ciencia Ficción",
+        "Suspenso"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "En un mundo postapocalíptico, un virus aniquila a prácticamente toda la humanidad. Los supervivientes se enfrentan a unos carroñeros errantes llamados \"Segadores\". El protagonista, Hig, un piloto, sobrevivió a la gripe pero perdió a su mujer.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/yLF5V8Ca1cyp8avqABzTZuoHc2K.jpg",
+      "cast": [
+        "Jacob Elordi",
+        "Josh Brolin",
+        "Margaret Qualley",
+        "Guy Pearce",
+        "Benedict Wong"
+      ],
+      "trailers": [
+        "a8qEBr7eYmc"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P779",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "b5bf838d-83b8-4a1e-926b-33ad25bb7d5c",
+      "type": "movie",
+      "name": "The Mongoose",
+      "enName": "La mangosta",
+      "year": 2026,
+      "rating": 6.629,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Suspenso"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Acusado de un delito que no cometió y sin nada que perder, un héroe de guerra llamado Ryan «Fang» Flanagan se enfrenta a las agresivas fuerzas del orden en una persecución en coche por todo el país, con la ayuda de sus compañeros de armas y de un público comprensivo que anima su huida.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/2UkYw2GCXif38KoX3vDFNZnVlbi.jpg",
+      "cast": [
+        "Liam Neeson",
+        "Marisa Tomei",
+        "Ving Rhames",
+        "Marcus Thomas",
+        "Michael Chiklis"
+      ],
+      "trailers": [
+        "ZloLYKUFuw0"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P780",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "d003f175-89b3-4f5f-a9de-d0af42f36313",
+      "type": "movie",
+      "name": "The Odyssey",
+      "enName": "La Odisea",
+      "year": 2026,
+      "rating": 8.028,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Fantasía"
+      ],
+      "region": "Reino Unido",
+      "language": "Español",
+      "description": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg",
+      "cast": [
+        "Matt Damon",
+        "Tom Holland",
+        "Anne Hathaway",
+        "Robert Pattinson",
+        "Himesh Patel"
+      ],
+      "trailers": [
+        "X9nUrOnHlz0",
+        "07DAunCV3Mw"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P781",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "0b4a18f6-bda7-4306-9a31-0a9dd7cd425c",
+      "type": "movie",
+      "name": "The Simpsons - Yellow Mirror",
+      "enName": "Los Simpson: Yellow Mirror: la realidad paralela de Homero",
+      "year": 2026,
+      "rating": 8.1,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Ciencia Ficción",
+        "Comedia"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Una lámpara defectuosa revela una verdad desgarradora sobre lo que Homer cree que es la realidad, y una tableta con inteligencia artificial se hace amiga de Maggie y la controla. Los Simpson luchan por encontrar la luz a través de dos historias oscuras, curiosas y extrañas.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/wybH2AK9kazNW7WYKST1YzUKP75.jpg",
+      "cast": [
+        "Dan Castellaneta",
+        "Nancy Cartwright",
+        "Julie Kavner",
+        "Yeardley Smith",
+        "Patti Harrison"
+      ],
+      "trailers": [
+        "zNyZ6OlMbh0"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P782",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "89c4e792-392b-4601-8d78-e38d44077a82",
+      "type": "movie",
+      "name": "Zip Wire",
+      "enName": "Cable mortal",
+      "year": 2026,
+      "rating": 7.453,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Suspenso"
+      ],
+      "region": "Reino Unido",
+      "language": "Español",
+      "description": "Cuando le roban su revolucionario descubrimiento farmacéutico y asesinan a su compañero, la investigadora Amy debe enfrentarse a su miedo a las alturas para escapar de unos atacantes sin escrúpulos, siendo la única vía de salvación una traicionera pasarela aérea. Para burlar a sus misteriosos perseguidores, tendrá que reunir hasta la última pizca de valor para proteger el descubrimiento científico que cambiará el mundo, y a sí misma, antes de que sea demasiado tarde.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/eLMHUOQ4mCMxePMbv0TIVB48zfe.jpg",
+      "cast": [
+        "MyAnna Buring",
+        "Joseph Millson",
+        "Saffron Burrows",
+        "Michael Amariah",
+        "Silvia Presente"
+      ],
+      "trailers": [
+        "M9tHmu0wNHM"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P783",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "d43bb696-f854-4425-aa45-e5cc6fa00fe6",
+      "type": "series",
+      "name": "The Lord of the Rings - The Rings of Power",
+      "enName": "El Señor de los Anillos: Los Anillos de Poder",
+      "year": 2022,
+      "rating": 7.221,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia Ficción",
+        "Fantasía"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
+      "cast": [
+        "Charlie Vickers",
+        "Morfydd Clark",
+        "Robert Aramayo",
+        "Owain Arthur",
+        "Sophia Nomvete"
+      ],
+      "trailers": [
+        "kLw1UrDqC9Q"
+      ],
+      "seasons": [],
+      "seasonCount": 3,
+      "episodeCount": 24,
+      "code": "S167",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "e92afd7b-aaf1-4af1-ad13-b678964decf6",
+      "type": "series",
+      "name": "La Isla de las tentaciones",
+      "enName": "La isla de las tentaciones",
+      "year": 2020,
+      "rating": 7.6,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Reality"
+      ],
+      "region": "España",
+      "language": "Español",
+      "description": "Cinco parejas que viven un momento crítico en su relación buscan la respuesta a la gran pregunta ¿Están hechos el uno para el otro? Los participantes vivirán separados pero no estarán solos. Convivirán con diez solteros y diez solteras que quieren encontrar el amor. Cuando esta experiencia termine, tendrán que decidir cómo quieren volver a casa: con su pareja, solos o con su nuevo amor.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/bPuWMRmy6AGP1XNks0Vd6VVjjy7.jpg",
+      "cast": [],
+      "trailers": [
+        "kszqhHJeuw4",
+        "Sntmkeerknk",
+        "EoDAvP3IUbA"
+      ],
+      "seasons": [],
+      "seasonCount": 12,
+      "episodeCount": 308,
+      "code": "S168",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "3c0fe4fe-44a1-46fe-b0ce-b1e98eed14a8",
+      "type": "series",
+      "name": "La Última",
+      "enName": "La última",
+      "year": 2022,
+      "rating": 6.5,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Drama"
+      ],
+      "region": "España",
+      "language": "Español",
+      "description": "Candela trabaja en una empresa de logística mientras persigue su sueño de convertirse en cantante. Su vida cambia una noche cuando un ejecutivo de una discográfica multinacional la escucha cantar en un bar. Esa misma noche, Candela se reencuentra con Diego, un antiguo compañero de su instituto que lucha por ser boxeador profesional.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/lwfK8nTfkkipzaw1crScp8LCcez.jpg",
+      "cast": [
+        "Aitana",
+        "Miguel Bernardeau",
+        "Luis Zahera",
+        "Aitor Luna",
+        "Jorge Perugorría"
+      ],
+      "trailers": [
+        "qc8xg3VaGEU"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 5,
+      "code": "S169",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "a42f256b-3e7b-48f6-92b6-d23d9343934a",
+      "type": "series",
+      "name": "El aprendiz",
+      "enName": "serie turca El aprendiz 2026",
+      "year": 2026,
+      "rating": 0,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Intriga"
+      ],
+      "region": "Turquía",
+      "language": "Español",
+      "description": "Tras la fachada de una organización que dice luchar por la justicia y cuyos miembros son denominados \"Aprendices\" se esconde una red sanguinaria. Cuando un sicario de la compañía (Llamado a sí mismo Terekeme)sufre grandes pérdidas, la máscara cae y empieza a ver el verdadero rostro de la gente a la que sirve, embarcándose en un inescrupuloso vieje de venganza.",
+      "imageUrl": "",
+      "cast": [],
+      "trailers": [
+        "poUBOHCfFWQ"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "S170",
+      "metadata": {
+        "translated": true
+      }
+    },
+    {
+      "id": "0b787fc3-3611-49fb-9e6f-cb673aa89536",
+      "type": "series",
+      "name": "Visionquest",
+      "enName": "VisionQuest",
+      "year": 2026,
+      "rating": 8.2,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Ciencia Ficción",
+        "Drama",
+        "Fantasía"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Tras reiniciarse, Visión ha estado huyendo de quienes pretenden convertirlo en un arma y ahora se encuentra escondido. Buscando un nuevo propósito, pide consejo a las distintas IA que están integradas en su programación, incluidos Friday, Edith, Jarvis y el infame Ultrón. Su discreta existencia llega a su fin cuando una recompensa por su cabeza le obliga a huir junto a Thomas Shepard, un misterioso joven que podría ser la reencarnación de su hijo. Mientras evita ser capturado, Visión tendrá que enfrentarse a su propia naturaleza, resistirse a la influencia de Ultrón y desentrañar el misterio que rodea a su joven compañero si quiere sobrevivir.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
+      "cast": [
+        "Paul Bettany",
+        "James Spader",
+        "Ruaridh Mollica",
+        "Todd Stashwick",
+        "Lauren Morais"
+      ],
+      "trailers": [
+        "v0rgfN2MCys"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 8,
+      "code": "S171",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "4159bc3f-9eb4-42a4-a9d8-d59e31aea60a",
+      "type": "series",
+      "name": "Lord of the Flies",
+      "enName": "El señor de las moscas",
+      "year": 2026,
+      "rating": 7.55,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Drama"
+      ],
+      "region": "Reino Unido",
+      "language": "Español",
+      "description": "Relata la historia de un grupo de chicos británicos atrapados en una isla tropical desocupada. Poco a poco van cayendo en la anarquía a medida que desaparecen las convenciones sociales y fracasan los intentos de gobernar responsablemente.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/o867yrias7YUjEvNrjoeQD97xHP.jpg",
+      "cast": [
+        "Winston Sawyers",
+        "David McKenna",
+        "Lox Pratt",
+        "Ike Talbut",
+        "Thomas Connor"
+      ],
+      "trailers": [
+        "7MMfBb78u3A"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 4,
+      "code": "S172",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "dcdaa4b2-d1aa-4eec-8a27-97dbfe413829",
+      "type": "movie",
+      "name": "Guardaespaldas por navidad",
+      "enName": "Guarding Stars",
+      "year": 2026,
+      "rating": 6.804,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/baYwDjfwRQud2Eibpay4XgvYSmv.jpg",
+      "cast": [
+        "Leighton Meester",
+        "Jared Padalecki",
+        "Andie MacDowell",
+        "Noah LaLonde",
+        "Shaun Johnston"
+      ],
+      "trailers": [
+        "OwJwuyzdpWg"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P784",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "ed25431f-dd22-4fac-9d94-89f8f6de9989",
+      "type": "movie",
+      "name": "Hacker: Todo el crimen tiene un inicio (Anonymous)",
+      "enName": "Hacker",
+      "year": 2016,
+      "rating": 6.249,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Suspenso"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Alex Danyliuk, un joven inmigrante de Ucrania, llega a Canadá y se involucra con una organización criminal online llamada Darkweb. Poco a poco se va convirtiendo en un adolescente hacker, aprendiendo a estafar tarjetas de crédito, cajeros automáticos, entrar en los bancos y, finalmente, el mercado de valores. Lo que comienza como una manera de ayudar a sus padres económicamente, pronto se convierte en una venganza personal contra todo el sistema bancario cuando su madre es despedida de su trabajo en el banco.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/A9WiW68z1vORtwOVkSXtBucgk4c.jpg",
+      "cast": [
+        "Callan McAuliffe",
+        "Lorraine Nicholson",
+        "Daniel Eric Gold",
+        "Clifton Collins Jr.",
+        "Zachary Bennett"
+      ],
+      "trailers": [
+        "FFGTHjYQgHw"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P785",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "57200328-f9dc-42ba-959f-a7c0f0f622a8",
+      "type": "movie",
+      "name": "Hermanastras",
+      "enName": "Steps",
+      "year": 2026,
+      "rating": 7.043,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Aventura",
+        "Comedia",
+        "Familiar",
+        "Fantasía"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "En esta encantadora e inusual comedia de acción, la hermanastra «malvada» de Cenicienta roba la varita del Hada Madrina y destruye la historia que conoce todo el mundo.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
+      "cast": [
+        "Ali Wong",
+        "Amanda Seyfried",
+        "Stephanie Hsu",
+        "Nikki Glaser",
+        "Daniel Radcliffe"
+      ],
+      "trailers": [
+        "rXKefkjeoQQ"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P786",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "32a1805a-9908-433b-8ec0-ac7e0cd76bec",
+      "type": "movie",
+      "name": "Let Us Prey",
+      "enName": "Let Us Prey",
+      "year": 2014,
+      "rating": 5.7,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Suspenso",
+        "Terror"
+      ],
+      "region": "Irlanda",
+      "language": "Español",
+      "description": "Rachel, una policía novata, está a punto de empezar su primer turno de noche en la comisaria de policía de un tranquilo pueblo. Un enigmático extraño es detenido en una de las celdas. Desde su confinamiento, el carismático solitario empezará a moldear las mentes de sus compañeros reclusos e incluso la de los funcionarios de policía. Influye en ellos para que puedan abandonarse al mal que hay latente en sus demonios interiores explotando en una noche llena de sangre y caos. Tan solo Rachel es capaz de resistirse a él… ¿Podrá sobrevivir?",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/7X5VhHwDaSLkrDoifRbfvGZJxFP.jpg",
+      "cast": [
+        "Liam Cunningham",
+        "Niall Greig Fulton",
+        "Pollyanna McIntosh",
+        "Douglas Russell",
+        "Bryan Larkin"
+      ],
+      "trailers": [
+        "psTWOqTVOOI"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P787",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "5d72a955-511d-4206-87a6-551b67c08d6e",
+      "type": "movie",
+      "name": "Morir no siempre sale bien",
+      "enName": "Morir no siempre sale bien",
+      "year": 2026,
+      "rating": 5.8,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia"
+      ],
+      "region": "España",
+      "language": "Español",
+      "description": "El marido y el hermano de Rosario se han quedado sin trabajo tras un despido improcedente. Para pagar sus deudas, deciden secuestrar el cadáver de su jefe y pedir un rescate. Pero Inés, la adinerada mujer del muerto, y sus hijos tienen otros planes. A pesar de pertenecer a mundos totalmente distintos, ambas familias se verán obligadas a intercambiar mucho más que un cuerpo.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/vKIi2b3YHdqYw6Sv4McybisYKpg.jpg",
+      "cast": [
+        "Tamara Casellas",
+        "Ana Wagener",
+        "Juan Carlos Vellido",
+        "Paula Muñoz",
+        "Raúl Prieto"
+      ],
+      "trailers": [
+        "sxUJNfQQy-g"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P788",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "a9b2e416-b53d-4ba0-bb69-2dafe922ce19",
+      "type": "movie",
+      "name": "Perfectos Mentirosos",
+      "enName": "Perfectos Mentirosos",
+      "year": 2026,
+      "rating": 7.104,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Suspenso"
+      ],
+      "region": "España",
+      "language": "Español",
+      "description": "Bienvenidos a Tagus, donde el poder, el privilegio y los secretos mortales se esconden tras fachadas perfectas. Jude Derry llega a esta exclusiva universidad con una misión oculta: infiltrarse en el círculo de los hermanos Cash para descubrir la verdad sobre la muerte de su hermano. Los tres herederos del imperio familiar, Aegan, el carismático y calculador primogénito, Adrik, el enigmático y misterioso hermano mediano, y Alex, el rebelde e impredecible hermano pequeño, dominan Tagus con un magnetismo al que nadie puede resistirse. Lo que comienza como una venganza personal se transforma en un peligroso triángulo de seducción, atracción prohibida y mentiras cuando Jude queda envuelta en la compleja dinámica familiar de los Cash. Con cada pista que descubre, se acerca más a una verdad que podría no solo destruir a la poderosa familia… sino también desvelar secretos que quizás ella misma no está preparada para enfrentar.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/1amYmUeoBi23kGcR2pWQclEzXk2.jpg",
+      "cast": [
+        "Irene Balmes",
+        "Глеб Абросимов",
+        "Pau Simon",
+        "Pablo Scapigliati",
+        "Asier Etxeandia"
+      ],
+      "trailers": [
+        "Om1IDTtPMRA"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P789",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "a3ab998d-658e-40dd-895d-75dbf3414a44",
+      "type": "movie",
+      "name": "Resident Evil",
+      "enName": "Resident Evil",
+      "year": 2026,
+      "rating": 7.523,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Aventura",
+        "Ciencia Ficción",
+        "Terror"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Película basada en la saga de videojuegos de Capcom del mismo nombre. En una reinvención totalmente nueva, el mensajero médico Bryan se ve inmerso en una carrera de acción sin descanso por la supervivencia, mientras el caos se desata a su alrededor.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/vrLEVObLGbUinE4sC4Lqao2dK0E.jpg",
+      "cast": [
+        "Austin Abrams",
+        "Paul Walter Hauser",
+        "Kali Reis",
+        "Zach Cherry",
+        "Johnno Wilson"
+      ],
+      "trailers": [
+        "d6oszs7f5aI"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P790",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "5bbfcf15-f414-45b1-ae09-b1e086049afc",
+      "type": "movie",
+      "name": "Rivales en la nieve",
+      "enName": "Clashing Through the Snow",
+      "year": 2026,
+      "rating": 6.096,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Dos editores rivales, Ryan Michell y Hannah Hendricks, se quedan tirados por una nevada navideña y se ven obligados a alquilar un coche para viajar a Nueva York, donde podrán salvar su carrera. Conforme se acumulan los percances en carretera y los desvíos hacia pueblecitos, el espíritu navideño consigue que su gran rivalidad se convierta en algo inesperado.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/ftCr0HXk945B19kJw3fO2L9n8yI.jpg",
+      "cast": [
+        "Christopher Briney",
+        "Michelle Randolph",
+        "Lukas Gage",
+        "Julia Fox",
+        "Paris Hilton"
+      ],
+      "trailers": [
+        "PW952Ngo9IA"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P791",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "ef30c1f4-0151-49fe-87aa-a7c59da72cab",
+      "type": "movie",
+      "name": "Sahara",
+      "enName": "Sahara",
+      "year": 2017,
+      "rating": 5.968,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Aventura",
+        "Comedia",
+        "Familiar"
+      ],
+      "region": "Francia",
+      "language": "Español",
+      "description": "Cansados de ser el chivo expiatorio de su comunidad, Ajar una serpiente y su amigo Pitt, el escorpión, deciden probar suerte en un cercano oasis habitado por la alta burguesía del desierto del Sahara y volver a encontrar a Eva, una hermosa serpiente de la que se enamoró Ajar locamente. Éste es el comienzo de divertidas aventuras que les conducirán a través del desierto en busca del amor y también a la búsqueda de ellos mismos.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/fSwgrnAKGdpIl0mm58PYeHI07Yx.jpg",
+      "cast": [
+        "Omar Sy",
+        "Louane",
+        "Franck Gastambide",
+        "Vincent Lacoste",
+        "Ramzy Bedia"
+      ],
+      "trailers": [
+        "WsANIbsBfM8"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P792",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "4f757602-615f-4c76-a632-cf35ad6c47c6",
+      "type": "movie",
+      "name": "The SpongeBob Movie Search for SquarePants",
+      "enName": "The SpongeBob Movie: Search for SquarePants",
+      "year": 2025,
+      "rating": 6.755,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Aventura",
+        "Comedia",
+        "Familiar",
+        "Fantasía"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Desesperado por ser un gran tipo, Bob Esponja se propone demostrar su valentía al Sr. Krabs siguiendo a The Flying Dutchman, un misterioso pirata fantasma, en una aventura marítima que lo lleva a las profundidades más profundas del mar profundo, donde ninguna Esponja ha ido antes.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/8pE6H7PHwINoQYPPU1fEcQz5gQ6.jpg",
+      "cast": [
+        "Tom Kenny",
+        "Mark Hamill",
+        "Clancy Brown",
+        "Bill Fagerbakke",
+        "Rodger Bumpass"
+      ],
+      "trailers": [
+        "VPBk6izFecU"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P793",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "4f46acaf-754b-4ee7-8f4f-88441f7229d7",
+      "type": "movie",
+      "name": "El niño",
+      "enName": "The Child",
+      "year": 2026,
+      "rating": 7.9,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Drama"
+      ],
+      "region": "España",
+      "language": "Español",
+      "description": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
+      "cast": [
+        "Belén Cuesta",
+        "Karra Elejalde",
+        "Pep Ambròs",
+        "Raquel Ferri",
+        "Joan Solé Martí"
+      ],
+      "trailers": [
+        "3WBI92NAGwMwybWO"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P794",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "bb432ed5-291d-4fc5-b556-34c4be927f92",
+      "type": "movie",
+      "name": "Fligth Risk",
+      "enName": "Amenaza en el aire",
+      "year": 2025,
+      "rating": 5.887,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Suspenso"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "En este claustrofóbico thriller, un piloto (Mark Wahlberg) transporta en su avioneta a una agente del servicio de MARSHALS de Estados Unidos (Michelle Dockery) que custodia a un testigo (Topher Grace) que va a testificar en un juicio contra la mafia. A medida que atraviesan las montañas de Alaska, las tensiones se disparan, ya que no todo el mundo a bordo es quien parece ser. Y a 3.000 metros de altura no hay escapatoria posible.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/8T6nkYb4W8BIeafmFffyfsRciTL.jpg",
+      "cast": [
+        "Mark Wahlberg",
+        "Michelle Dockery",
+        "Topher Grace",
+        "Leah Remini",
+        "Maaz Ali"
+      ],
+      "trailers": [
+        "HIVs8u0rMNk"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P795",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "9b343883-a94c-4570-957f-f5c0ab83b0ca",
+      "type": "movie",
+      "name": "In Your Dreams",
+      "enName": "In Your Dreams",
+      "year": 2025,
+      "rating": 6.916,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Aventura",
+        "Comedia",
+        "Familiar",
+        "Fantasía"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Stevie y su hermano pequeño Elliot viajan al absurdo mundo de sus sueños para pedirle a Sandman que les conceda un deseo: la familia perfecta.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/z2v3lNAA2ymrZuKof4J2vqFIBdw.jpg",
+      "cast": [
+        "Jolie Hoang-Rappaport",
+        "Elias Janssen",
+        "Simu Liu",
+        "Craig Robinson",
+        "Cristin Milioti"
+      ],
+      "trailers": [
+        "tZ8pfVOLAZ4"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P796",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "265710a6-afea-4e6e-ad69-99803aca4887",
+      "type": "movie",
+      "name": "Jurassic World - Rebirth",
+      "enName": "Jurassic World: El renacer",
+      "year": 2025,
+      "rating": 6.233,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia Ficción"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Cinco años después de los eventos de \"Dominion\", la ecología del planeta ha demostrado ser insoportable para los dinosaurios, donde los pocos que quedan viven aislados en las regiones ecuatoriales. Zora Bennett es contratada para dirigir a un equipo de especialistas cuyo objetivo es conseguir el material genético de las tres criaturas más grandes, las cuales tienen en su ADN la clave para fabricar un medicamento que aportará grandes beneficios a la humanidad. Pero la operación se cruzará con una familia cuyo barco volcó y todos acabarán en una isla prohibida ocupada por dinosaurios de numerosas especies, donde tendrán que hacer lo imposible para sobrevivir.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/2sbGd7kDhMicDkT097FR9a2JyGU.jpg",
+      "cast": [
+        "Scarlett Johansson",
+        "Mahershala Ali",
+        "Jonathan Bailey",
+        "Rupert Friend",
+        "Manuel García-Rulfo"
+      ],
+      "trailers": [
+        "1R3LTANp7hw",
+        "N91J2N3uLgY"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P797",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "2cbcfc48-314e-4f41-857e-290e602519ce",
+      "type": "movie",
+      "name": "La venganza del charro negro",
+      "enName": "La venganza del Charro Negro",
+      "year": 2026,
+      "rating": 7,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Familiar",
+        "Fantasía",
+        "Terror"
+      ],
+      "region": "México",
+      "language": "Español",
+      "description": "espués de varios años, el temible Charro Negro regresa con un nuevo propósito: vengarse de Leo San Juan y cobrar una deuda que ha quedado pendiente. Para lograrlo, liberará a algunas de las criaturas y leyendas sobrenaturales que Leo ha enfrentado a lo largo de sus aventuras, obligándolo a reencontrarse con sus antiguos enemigos. Pero esta vez, el Charro Negro tiene un objetivo mucho más personal: su hermano, Nando.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/k60FyAa1FSBVfQQkJ0gSXZzoD7B.jpg",
+      "cast": [
+        "Benny Emmanuel",
+        "Emilio Treviño",
+        "Mayté Cordero",
+        "Erick Elías",
+        "Annie Rojas"
+      ],
+      "trailers": [
+        "niYo3d_Ur64"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P798",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "19c2c8e5-da5e-449c-bf64-c6ea05a7b6f3",
+      "type": "movie",
+      "name": "Mickeys home alone",
+      "enName": "Mickey: Solo en casa",
+      "year": 2026,
+      "rating": 7.773,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Comedia",
+        "Familiar"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Cuando la pandilla se deja en casa sin querer a Mickey y Pluto por Navidad, la pareja debe proteger su cena de Nochebuena de unos peludos ladrones. Mientras, Minnie y sus amigos vuelven corriendo a casa.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/yBPfZmi3Ou38aiZUxyzhPfhiquR.jpg",
+      "cast": [
+        "Bret Iwan",
+        "Kaitlyn Robrock",
+        "Tony Anselmo",
+        "Tress MacNeille",
+        "Bill Farmer"
+      ],
+      "trailers": [
+        "sNL2Ng6l3y8"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P799",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "b9148597-b587-4436-b194-a6fe9ffc0181",
+      "type": "movie",
+      "name": "Steps",
+      "enName": "Hermanastras",
+      "year": 2026,
+      "rating": 7.156,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Aventura",
+        "Comedia",
+        "Familiar",
+        "Fantasía"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "En esta encantadora e inusual comedia de acción, la hermanastra «malvada» de Cenicienta roba la varita del Hada Madrina y destruye la historia que conoce todo el mundo.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
+      "cast": [
+        "Ali Wong",
+        "Amanda Seyfried",
+        "Stephanie Hsu",
+        "Nikki Glaser",
+        "Daniel Radcliffe"
+      ],
+      "trailers": [
+        "rXKefkjeoQQ"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P800",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "350829ea-375a-4764-9f45-e75b4017dc6a",
+      "type": "movie",
+      "name": "The Hunchback",
+      "enName": "Quasimodo, el alma de París",
+      "year": 2026,
+      "rating": 6.5,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Drama"
+      ],
+      "region": "Francia",
+      "language": "Español",
+      "description": "París, 1830. Mientras el cólera se extiende, un jorobado al que persiguen para hacer experimentos médicos con él se ve atrapado entre la inestabilidad política y un amor imposible.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/yE4wXKB4KPB1Jpp3gDQz5zD1HCa.jpg",
+      "cast": [
+        "Vincent Cassel",
+        "Karim Leklou",
+        "Daphné Patakia",
+        "Benjamin Voisin",
+        "Noémie Lvovsky"
+      ],
+      "trailers": [
+        "f1gCbWj1LIM"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P801",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "1927a1c7-8b19-45ef-b6c1-af25f23ed703",
+      "type": "movie",
+      "name": "The life list",
+      "enName": "The Life List",
+      "year": 2025,
+      "rating": 6.919,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "region": "Francia",
+      "language": "Español",
+      "description": "Cuando su madre la envía a una misión para completar su lista de deseos de la adolescencia, una joven desvela secretos familiares, encuentra el amor... y se redescubre.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/r6K6spYEWf7aDGsY4EdkScZW1Hl.jpg",
+      "cast": [
+        "Sofia Carson",
+        "Kyle Allen",
+        "Sebastian de Souza",
+        "Connie Britton",
+        "José Zúñiga"
+      ],
+      "trailers": [
+        "D2_eGh34vKo"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P802",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "de02fa39-7ac9-401e-ae37-bface63258b1",
+      "type": "series",
+      "name": "Blade Runner 2099",
+      "enName": "Blade Runner 2099",
+      "year": 2026,
+      "rating": 6.192,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Ciencia Ficción",
+        "Drama",
+        "Fantasía"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "cast": [
+        "Michelle Yeoh",
+        "Hunter Schafer",
+        "Dimitri Abold",
+        "Lewis Gribben"
+      ],
+      "trailers": [
+        "xVWVXv5u9Hg",
+        "mwz4QJHAsVQ"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 8,
+      "code": "S173",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "2dfc31a5-a9d5-4b44-af1b-2a5882f42840",
+      "type": "series",
+      "name": "Enemigo Íntimo",
+      "enName": "Enemigo íntimo",
+      "year": 2018,
+      "rating": 7.646,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Drama"
+      ],
+      "region": "México",
+      "language": "Español",
+      "description": "Un hermano y una hermana fueron trágicamente separados a una edad temprana y se cruzan como extraños varios años después en lados opuestos de la ley.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/81URAPXi0GP9Ul4MxcVSiDEnpPq.jpg",
+      "cast": [
+        "Matías Novoa",
+        "Fernanda Castillo",
+        "Raúl Méndez",
+        "Leonardo Daniel",
+        "Guillermo Quintanilla"
+      ],
+      "trailers": [
+        "3SWUgP-uDyY"
+      ],
+      "seasons": [],
+      "seasonCount": 2,
+      "episodeCount": 113,
+      "code": "S174",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "50fdf37c-69e4-4afb-8215-c3f83f077ffd",
+      "type": "series",
+      "name": "Trinity",
+      "enName": "Trinity",
+      "year": 2026,
+      "rating": 6.092,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Guerra",
+        "Política"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Tras conocer al secretario de Defensa, una heroica oficial de la Marina destapa un rastro de secretos que podrían vincularlo a una amenaza mundial.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "cast": [
+        "Gugu Mbatha-Raw",
+        "Richard Madden",
+        "J. D. Pardo",
+        "Marcia Gay Harden"
+      ],
+      "trailers": [
+        "KRiu3vjkhXs"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 7,
+      "code": "S175",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "45c41dfc-2d32-4e15-971e-5eeacc48107d",
+      "type": "movie",
+      "name": "Afterburn",
+      "enName": "Afterburn (Zona cero)",
+      "year": 2025,
+      "rating": 6.2,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Ciencia Ficción",
+        "Comedia"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Un grupo de cazadores de tesoros postapocalípticos busca reliquias antiguas en una Tierra que ha quedado casi medio destruida por una enorme erupción solar.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/soZdshVi2nQpCWqQkS8qumUNNqO.jpg",
+      "cast": [
+        "Dave Bautista",
+        "Ольга Куриленко",
+        "Kristofer Hivju",
+        "Samuel L. Jackson",
+        "Daniel Bernhardt"
+      ],
+      "trailers": [
+        "QeEPiSMsrBQ"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P803",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "5a16c283-4cf8-498c-9e91-b0b257eb6f5b",
+      "type": "movie",
+      "name": "Chicas Tristes",
+      "enName": "Sad Girls",
+      "year": 2026,
+      "rating": 6.958,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Drama"
+      ],
+      "region": "México",
+      "language": "Español",
+      "description": "La Maestra y Paula son las mejores nadadoras de su equipo y, además, mejores amigas, hasta que un incidente en una fiesta lo cambia todo. La Maestra, intensa e imparable, se da cuenta de que algo ha cambiado en Paula, sumiéndola en la tristeza. Cuando la verdad sale a la luz, ambas se enfrentan a una decisión imposible: Paula quiere guardar silencio, mientras que La Maestra busca venganza. Su amistad, hasta entonces inquebrantable, se verá puesta a prueba como nunca antes.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/u21TUkylWo2oF1325S7ubimZDEj.jpg",
+      "cast": [
+        "Rocío Guzmán",
+        "Darana Álvarez",
+        "Tatsumi Milori",
+        "Tomás García Agraz",
+        "Mónica del Carmen"
+      ],
+      "trailers": [
+        "iWNr0UF6PSM"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P804",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "9cfa030c-a509-4ce6-b107-f4ae6acea804",
+      "type": "movie",
+      "name": "Clayface",
+      "enName": "Clayface",
+      "year": 2026,
+      "rating": 7.7,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Ciencia Ficción",
+        "Suspenso",
+        "Terror"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
+      "cast": [
+        "Tom Rhys Harries",
+        "Naomi Ackie",
+        "Eddie Marsan",
+        "Max Minghella",
+        "David Dencik"
+      ],
+      "trailers": [
+        "WGOv9Pzh9cE"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P805",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "1e7f7fe0-efa6-48ac-8fe2-8467b234039c",
+      "type": "movie",
+      "name": "Destruction - Los Angeles",
+      "enName": "Destruction: Los Angeles",
+      "year": 2020,
+      "rating": 5.786,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Aventura"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Una erupción volcánica y un repentino terremoto devastaron a Los Ángeles, y el reportero John Benson lo aprovecha una vez en la vida para cubrir las últimas noticias del epicentro O puede elegir reunir a su familia en medio de un pandemonio y llevarlo a un lugar seguro.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/xbxpYjTrOgbQTtPrgdpl3EOu75q.jpg",
+      "cast": [
+        "Craig Sheffer",
+        "Cynthia Watros",
+        "Romeo",
+        "Emmanuelle Vaugier",
+        "C.J. Valleroy"
+      ],
+      "trailers": [
+        "Q4_6HP7krZ8"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P806",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "25137de2-b509-4575-b33a-4798b2afa4fc",
+      "type": "movie",
+      "name": "In Holidaze",
+      "enName": "Atrapada en las vacaciones",
+      "year": 2026,
+      "rating": 6.297,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia",
+        "Fantasía",
+        "Romance"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Tras un monumental fracaso amoroso, una veinteañera sin rumbo fijo se ve atrapada en un bucle temporal que la obliga a vivir la misma Navidad en la cabaña de su familia una y otra vez hasta que descubra lo que realmente la hace feliz.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/snenScnyZmElBoco92lOuITgl2I.jpg",
+      "cast": [
+        "Maddie Ziegler",
+        "Graham Phillips",
+        "Rob Lowe",
+        "Elias Kacavas",
+        "Patton Oswalt"
+      ],
+      "trailers": [
+        "c9Y5ImRN-ys"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P807",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "c93aafcf-a6e8-4897-9f35-12c6b45b33a3",
+      "type": "movie",
+      "name": "Bob Esponja: Feliz Navidad, Sr. Plankton",
+      "enName": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
+      "year": 2026,
+      "rating": 9.6,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Comedia",
+        "Familiar"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Cuando Plankton toma el Polo Norte, Bob Esponja, Don Cangrejo y un grupo de inadaptados se unen para salvar la Navidad.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/sZiPj77l3AzazIuZSckzat2stpy.jpg",
+      "cast": [
+        "Tom Kenny",
+        "Bill Fagerbakke",
+        "Rodger Bumpass",
+        "Clancy Brown",
+        "Mr. Lawrence"
+      ],
+      "trailers": [
+        "qQU7yuU5Blg"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P808",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "467f941b-8e82-4128-999c-4f97858eb2b4",
+      "type": "movie",
+      "name": "The Gallerist",
+      "enName": "La Galerista",
+      "year": 2026,
+      "rating": 6.07,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Una galerista desesperada por triunfar hace pasar un cadáver por arte y convierte su exposición en una arriesgada apuesta por la fama.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/nUtibT5DJzOUOBbBHcVquRnmEqI.jpg",
+      "cast": [
+        "Natalie Portman",
+        "Jenna Ortega",
+        "Catherine Zeta-Jones",
+        "Da'Vine Joy Randolph",
+        "Zach Galifianakis"
+      ],
+      "trailers": [
+        "8wd2h7egoHk"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P809",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "724ddfc4-ecd7-4527-ad5b-a1a42a2fb3c6",
+      "type": "movie",
+      "name": "The invite",
+      "enName": "La invitación",
+      "year": 2026,
+      "rating": 7.191,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Una pareja invita a los vecinos a su casa, lo que desencadena una velada llena de giros inesperados, revelando emociones profundamente reprimidas y una sexualidad inexplorada en esta historia que explora las complejidades de las relaciones de hoy en día.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/vh2ADkA9jem0CJgH7dQjirEiLHK.jpg",
+      "cast": [
+        "Olivia Wilde",
+        "Seth Rogen",
+        "Penélope Cruz",
+        "Edward Norton"
+      ],
+      "trailers": [
+        "iXtNxFftmTk"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P810",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "e2ed57b5-8faa-41a6-a729-78203fa1deda",
+      "type": "movie",
+      "name": "The man with the bag",
+      "enName": "En busca del saco mágico (Misión bolsa mágica)",
+      "year": 2026,
+      "rating": 6.47,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Familiar",
+        "Fantasía"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
+      "cast": [
+        "Alan Ritchson",
+        "Arnold Schwarzenegger",
+        "Awkwafina",
+        "Michael Cyril Creighton",
+        "Liza Koshy"
+      ],
+      "trailers": [
+        "Ejj3RZdihLE"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P811",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "b92f7b76-5d74-4802-aa2e-33dcf7518796",
+      "type": "movie",
+      "name": "Whalefall",
+      "enName": "La caída de la ballena",
+      "year": 2026,
+      "rating": 7.199,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Suspenso"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Un buzo decidido a finalmente econtrar a su padre se aventura a las profundidades del Cañón de Monterrey. Pero un inesperado encuentro con un cachalote lo deja atrapado, sin fórma de regresar a la superficie y con solo una hora de oxígeno restante. Allí reflexiona sobre la complicada relación que tenía con su padre ý se da cuenta de que todo lo que le enseñó podría ser la clave para sobrevivir.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/sNxXmID2GZT4dvQNDbKdTkZPyl6.jpg",
+      "cast": [
+        "Austin Abrams",
+        "Josh Brolin",
+        "Elisabeth Shue",
+        "John Ortiz",
+        "Jane Levy"
+      ],
+      "trailers": [
+        "5webTf9wplE",
+        "mbh8_1PjCdQ"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P812",
       "metadata": {
         "enriched": true,
         "translated": true,
