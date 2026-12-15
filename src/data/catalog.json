@@ -1,5 +1,5 @@
 {
-  "version": 1.8,
+  "version": 1.9,
   "genres": [
     "Acción",
     "Animado",
@@ -33632,44 +33632,6 @@
       }
     },
     {
-      "id": "e1d47d42-f931-4c0e-ae49-01fb55771d40",
-      "type": "movie",
-      "name": "Coartada",
-      "enName": "Coartadas",
-      "year": 2025,
-      "rating": 6,
-      "sizeGb": 0,
-      "isPremiere": false,
-      "genres": [
-        "Comedia",
-        "Romance"
-      ],
-      "region": "España",
-      "language": "Español",
-      "description": "Miguel tiene una empresa que proporciona coartadas imposibles a aquellos clientes que necesitan engañar a sus parejas, padres o jefes. Cuando se enamora de Blanca, una jueza que odia las mentiras, su mundo se pone patas arriba.",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/nllCLiirEjiF78efF9pk8XSTm2Z.jpg",
-      "cast": [
-        "Jaime Lorente",
-        "Adriana Torrebejano",
-        "Leo Harlem",
-        "Llum Barrera",
-        "Antón Lofer"
-      ],
-      "trailers": [
-        "mKy1brUfBAw"
-      ],
-      "seasons": [],
-      "seasonCount": 1,
-      "episodeCount": 1,
-      "code": "P737",
-      "metadata": {
-        "enriched": true,
-        "translated": true,
-        "genresEnriched": true,
-        "titlesChecked": true
-      }
-    },
-    {
       "id": "c21a4be3-85e9-4940-b66f-d18761d5ca8f",
       "type": "movie",
       "name": "Coco",
@@ -36905,6 +36867,431 @@
         "translated": true,
         "genresEnriched": true,
         "titlesChecked": true
+      }
+    },
+    {
+      "id": "7d8a3d07-bb46-490a-8e88-13cee11f503a",
+      "type": "movie",
+      "name": "Novia Cibernética",
+      "enName": "Cyber Bride",
+      "year": 2019,
+      "rating": 2.8,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Ciencia Ficción"
+      ],
+      "region": "Reino Unido",
+      "language": "Español",
+      "description": "Después de que su esposa muere trágicamente, un esposo viudo desesperado encuentra un servicio en línea que puede traerla de vuelta, pero no todo es lo que parece.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/fSETAm9ngCAtUVdeYxNsopOKCG2.jpg",
+      "cast": [
+        "Rebecca Finch",
+        "Andrew Hollingworth",
+        "Claudine-Helene Aumord",
+        "Peter Cosgrove",
+        "Tony Manders"
+      ],
+      "trailers": [
+        "WymawXP2CUs"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P813",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "cdb29058-0e9c-490a-a82d-c795ba8ad400",
+      "type": "movie",
+      "name": "El diario de Greg en Navidad: Volando voy",
+      "enName": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "year": 2026,
+      "rating": 6.5,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Comedia",
+        "Familiar"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Con el estrés de las navidades a la vuelta de la esquina, la familia Heffley —para desgracia de Greg— toma una decisión a última hora: escaparse a una isla, a un resort todo incluido, para pegarse unas merecidas vacaciones y relajarse. Conforme les van ocurriendo una serie de divertidas peripecias, los Heffley descubren que el paraíso no es tan bonito como lo pintan. ¿Podrán salvar el viaje o su escapada a la isla acabará en desastre?",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/ax8BahPf1pPq8NfAqFz6sYnAcsb.jpg",
+      "cast": [
+        "Jacob Isaac Peterson",
+        "Chris Diamantopoulos",
+        "Erica Cerra",
+        "Hunter Dillon",
+        "Gracen Newton"
+      ],
+      "trailers": [
+        "EHTVP7ifMzc"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P814",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "fe10f7c9-5688-4e9e-bc30-d9acb97ad977",
+      "type": "movie",
+      "name": "Driver - The Pretenders",
+      "enName": "Drive - Los farsantes_Velocidad y deseo",
+      "year": 2026,
+      "rating": 7.539,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Romance",
+        "Suspenso"
+      ],
+      "region": "Alemania",
+      "language": "Español",
+      "description": "Una joven mecánica de coches de carreras finge estar comprometida con la estrella más escandalosa del mundo del automovilismo: oficialmente, por su reputación; pero, en secreto, para tener la oportunidad de ponerse al volante. Pronto, la mentira amenaza con lo destruir todo.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/dL0nwYw4CC0164W4kM663Rgi1ZL.jpg",
+      "cast": [
+        "Lisa-Marie Koroll",
+        "Amin Baahmed",
+        "Gustav Schmidt",
+        "Mišel Matičević",
+        "Lucie Heinze"
+      ],
+      "trailers": [
+        "kjK9isscB20"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P815",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "1d2fee7e-398f-4149-8825-ada0d559651b",
+      "type": "movie",
+      "name": "El gran diluvio",
+      "enName": "대홍수",
+      "year": 2025,
+      "rating": 5.97,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Aventura",
+        "Ciencia Ficción",
+        "Drama"
+      ],
+      "region": "Corea del Sur",
+      "language": "Español",
+      "description": "En el que podría ser el último día en la Tierra, una lucha a vida o muerte en un piso inundado se convierte en la única esperanza de supervivencia de la humanidad.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/qIzSyT2AmDxkcQ0zOAeTbtZR9EQ.jpg",
+      "cast": [
+        "김다미",
+        "박해수",
+        "권은성",
+        "전혜진",
+        "박병은"
+      ],
+      "trailers": [
+        "avtunpP2a9M"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P816",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "b8eded80-fbcc-4972-80de-79bfd6245b3d",
+      "type": "movie",
+      "name": "El Hoyo",
+      "enName": "El hoyo 1",
+      "year": 2019,
+      "rating": 6.962,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Ciencia Ficción",
+        "Drama",
+        "Suspenso"
+      ],
+      "region": "España",
+      "language": "Español",
+      "description": "Un lugar misterioso, una prisión indescriptible, un agujero muy profundo. Un número desconocido de niveles. Dos reclusos viviendo en cada nivel. Una plataforma descendente que contiene alimentos para todos ellos. Una lucha inhumana por la supervivencia, pero también una oportunidad para ser solidario.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/qv30R1uDDKTLWDlNc3qi6MRdRf0.jpg",
+      "cast": [
+        "Ivan Massagué",
+        "Antonia San Juan",
+        "Zorion Eguileor",
+        "Emilio Buale",
+        "Alexandra Masangkay"
+      ],
+      "trailers": [
+        "EVtlxpusGpM"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P817",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "e099bc11-cb4a-42b9-bb2b-4a49b2564d84",
+      "type": "movie",
+      "name": "En nombre de otro",
+      "enName": "En nombre de otro",
+      "year": 2026,
+      "rating": 8.033,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Crimen",
+        "Misterio",
+        "Suspenso"
+      ],
+      "region": "España",
+      "language": "Español",
+      "description": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha decidido entregarse ahora y qué pretende con su confesión. A partir de ahí, su relato no tarda en vincularse a otro crimen que parecía cerrado, y cuya resolución escapa de toda lógica.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/jDvblc6nOYnOY21gOADJwxMJMgj.jpg",
+      "cast": [
+        "Eduard Fernández",
+        "Mario Casas",
+        "Blanca Suárez",
+        "Nicolás Francella",
+        "Alexandra Jiménez"
+      ],
+      "trailers": [
+        "9DGfzIShusc"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P818",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "a0bd062e-dbb1-4445-89ae-c6c1d416861e",
+      "type": "movie",
+      "name": "How to rob a bank",
+      "enName": "Cómo robar un banco",
+      "year": 2026,
+      "rating": 6.7,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspenso"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/eeYxteqkQ06xL4Bx1uMttC1q317.jpg",
+      "cast": [
+        "Nicholas Hoult",
+        "Zoë Kravitz",
+        "Pete Davidson",
+        "John C. Reilly",
+        "Anna Sawai"
+      ],
+      "trailers": [
+        "tKtg0S1rm2M"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P819",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "8d1f598b-7a1d-4572-8f4e-37563d8e5404",
+      "type": "movie",
+      "name": "Wildwood",
+      "enName": "Wildwood: El Bosque Salvaje",
+      "year": 2026,
+      "rating": 8.28,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Aventura",
+        "Fantasía"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/vGdgZD72AaZEjJuDOCIrWueX4tZ.jpg",
+      "cast": [
+        "Peyton Elizabeth Lee",
+        "Jacob Tremblay",
+        "Carey Mulligan",
+        "Mahershala Ali",
+        "Richard E. Grant"
+      ],
+      "trailers": [
+        "qWX1ba0f-Qg"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P820",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "a3adb7dc-8c2a-42ca-957e-60eac8743bbe",
+      "type": "movie",
+      "name": "Gru 4. Mi villano favorito",
+      "enName": "Despicable Me 4",
+      "year": 2024,
+      "rating": 6.944,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Animado",
+        "Ciencia Ficción",
+        "Comedia",
+        "Familiar"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Gru, Lucy y las niñas -Margo, Edith y Agnes- dan la bienvenida a un nuevo miembro en la familia: Gru Junior, que parece llegar con el propósito de ser un suplicio para su padre. Gru tendrá que enfrentarse en esta ocasión a su nueva némesis Maxime Le Mal y su sofisticada y malévola novia Valentina, lo que obligará a la familia a tener que darse a la fuga. Cuarta entrega de 'Gru, mi villano favorito'.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/b6JX0fBne5yPFNBtdp4Imi3CpiE.jpg",
+      "cast": [
+        "Steve Carell",
+        "Kristen Wiig",
+        "Will Ferrell",
+        "Sofía Vergara",
+        "Miranda Cosgrove"
+      ],
+      "trailers": [
+        "zUFt9_WOoPc",
+        "ulPKDcGwxUg"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P821",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "e0393ab8-904a-4ede-b41d-1ced7f361fe1",
+      "type": "movie",
+      "name": "Permafrost",
+      "enName": "Permafrost",
+      "year": 2026,
+      "rating": 6.73,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Comedia"
+      ],
+      "region": "Suecia",
+      "language": "Español",
+      "description": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
+      "cast": [
+        "Björn Gustafsson",
+        "Aliette Opheim",
+        "Bahador Foladi",
+        "Marie Richardson",
+        "Vera Vitali"
+      ],
+      "trailers": [
+        "OETcLhpiXCU"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P822",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "b36e3318-c5cc-4d09-a4ac-07cb6667b469",
+      "type": "movie",
+      "name": "Un mal día",
+      "enName": "Bad Day",
+      "year": 2026,
+      "rating": 6.074,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "En esta comedia con Cameron Diaz, Joy, una madre soltera, lidia con uno de los peores y más locos días de su vida e intenta cumplir una pequeña promesa que le hizo a su hija.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
+      "cast": [
+        "Cameron Diaz",
+        "Rhenzy Feliz",
+        "Danielle Brooks",
+        "Jessica Belkin",
+        "Ed O'Neill"
+      ],
+      "trailers": [
+        "tkMMsPiNAfo"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P823",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
       }
     }
   ]
