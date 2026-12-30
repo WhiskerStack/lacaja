@@ -1,5 +1,5 @@
 {
-  "version": 1.9,
+  "version": 2,
   "genres": [
     "Acción",
     "Animado",
@@ -50,6 +50,7 @@
     "Estonia",
     "Finlandia",
     "Francia",
+    "Hungria",
     "India",
     "Indonesia",
     "Irlanda",
@@ -35073,45 +35074,6 @@
       }
     },
     {
-      "id": "26a839ed-5c07-4d0b-9606-50b4e0305708",
-      "type": "movie",
-      "name": "Matchbox - The movie",
-      "enName": "Matchbox: La película",
-      "year": 2026,
-      "rating": 7.471,
-      "sizeGb": 0,
-      "isPremiere": false,
-      "genres": [
-        "Acción",
-        "Aventura",
-        "Comedia"
-      ],
-      "region": "Estados Unidos",
-      "language": "Español",
-      "description": "Varios amigos de la infancia se reúnen y el reencuentro se sale de madre cuando acaban metidos en un peligroso complot internacional y se ven obligados a salvar el mundo.",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/ev2GnYar3LUyui8sOu4gqeMXvLi.jpg",
-      "cast": [
-        "John Cena",
-        "Jessica Biel",
-        "Arturo Castro",
-        "Sam Richardson",
-        "Teyonah Parris"
-      ],
-      "trailers": [
-        "4x2ZfYax9io"
-      ],
-      "seasons": [],
-      "seasonCount": 1,
-      "episodeCount": 1,
-      "code": "P775",
-      "metadata": {
-        "enriched": true,
-        "translated": true,
-        "genresEnriched": true,
-        "titlesChecked": true
-      }
-    },
-    {
       "id": "8bb55edc-ec2f-4096-9366-213c7aa0c181",
       "type": "movie",
       "name": "Othet Mommy",
@@ -36253,47 +36215,6 @@
       }
     },
     {
-      "id": "b9148597-b587-4436-b194-a6fe9ffc0181",
-      "type": "movie",
-      "name": "Steps",
-      "enName": "Hermanastras",
-      "year": 2026,
-      "rating": 7.156,
-      "sizeGb": 0,
-      "isPremiere": false,
-      "genres": [
-        "Animado",
-        "Aventura",
-        "Comedia",
-        "Familiar",
-        "Fantasía"
-      ],
-      "region": "Estados Unidos",
-      "language": "Español",
-      "description": "En esta encantadora e inusual comedia de acción, la hermanastra «malvada» de Cenicienta roba la varita del Hada Madrina y destruye la historia que conoce todo el mundo.",
-      "imageUrl": "https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
-      "cast": [
-        "Ali Wong",
-        "Amanda Seyfried",
-        "Stephanie Hsu",
-        "Nikki Glaser",
-        "Daniel Radcliffe"
-      ],
-      "trailers": [
-        "rXKefkjeoQQ"
-      ],
-      "seasons": [],
-      "seasonCount": 1,
-      "episodeCount": 1,
-      "code": "P800",
-      "metadata": {
-        "enriched": true,
-        "translated": true,
-        "genresEnriched": true,
-        "titlesChecked": true
-      }
-    },
-    {
       "id": "350829ea-375a-4764-9f45-e75b4017dc6a",
       "type": "movie",
       "name": "The Hunchback",
@@ -37292,6 +37213,1253 @@
         "enriched": true,
         "translated": true,
         "genresEnriched": true
+      }
+    },
+    {
+      "id": "8b2be0d8-b69c-4c2d-abc2-963ae6670f25",
+      "type": "movie",
+      "name": "200% Lobo",
+      "enName": "200% Wolf",
+      "year": 2024,
+      "rating": 6.7,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Animado",
+        "Aventura",
+        "Comedia",
+        "Familiar",
+        "Fantasía"
+      ],
+      "region": "Australia",
+      "language": "Español",
+      "description": "El valiente caniche rosa Freddy Lupin tiene todo lo necesario para liderar a su manada de hombre lobo. Salvo una: el respeto. Si fuera, tan solo, un poco más lobo. Pero, cuando un joven espíritu de la luna, Moopoo, le transforma en hombre lobo y lanza un hechizo sobre la Tierra, Freddy debe restaurar el orden cósmico antes de que la Tierra y la Luna colisionen ¡Madre mía!  Con Batty y el resto de amigos caninos, Freddy debe llevar al pícaro Moopoo hasta la misteriosa Zona caza-lobos y encontrar a una misteriosa bruja. Si el equipo puede evitar convertirse en sapos y Freddy puede resistir la fuerza de la magia prohibida, tal vez, consigan enviar a Moopoo a casa y salvar a la humanidad. Una cosa es segura: Freddy nunca volverá a cuestionarse ser un caniche.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/sV4ZIn7C9vodpnXFKaUeSsIlMGp.jpg",
+      "cast": [
+        "Ilai Swindells",
+        "Samara Weaving",
+        "Jennifer Saunders",
+        "Akmal Saleh",
+        "Peter McAllum"
+      ],
+      "trailers": [
+        "nBeQeufBrsc"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P824",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "2f7ef0ec-2a2b-4b7f-8244-99acbb3d52c3",
+      "type": "movie",
+      "name": "Asiento Mortal",
+      "enName": "She Rides Shotgun",
+      "year": 2025,
+      "rating": 7,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspenso"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Tras salir de prisión, Nate debe proteger a su hija Polly de una peligrosa banda que ha puesto precio a sus vidas. Juntos emprenden una huida violenta y desesperada por el desierto, mientras él le enseña a sobrevivir en un mundo brutal. En el camino, padre e hija forjan un profundo vínculo marcado por la redención y el crecimiento mutuo... Adaptación de la premiada novela de Jordan Harper.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/1ofdDh4ZHeFczYBKGYu4JEPuBsG.jpg",
+      "cast": [
+        "Taron Egerton",
+        "Ana Sophia Heger",
+        "Rob Yang",
+        "Odessa A'zion",
+        "David Lyons"
+      ],
+      "trailers": [
+        "xsxFOih7qAQ"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P825",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "c6a59cea-0045-41af-9db3-851082b22199",
+      "type": "movie",
+      "name": "Digger",
+      "enName": "Digger",
+      "year": 2026,
+      "rating": 7.392,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
+      "cast": [
+        "Tom Cruise",
+        "Riz Ahmed",
+        "John Goodman",
+        "Sandra Hüller",
+        "Michael Stuhlbarg"
+      ],
+      "trailers": [
+        "xU2jWSsaWY0",
+        "4jNrucYsh4A"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P826",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "d053a1eb-47a7-4193-946c-2dcdeedc34a4",
+      "type": "movie",
+      "name": "Django desencadenado",
+      "enName": "Django Unchained",
+      "year": 2012,
+      "rating": 8.196,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Dos años antes de estallar la Guerra Civil (1861-1865), Schultz, un cazarrecompensas alemán que le sigue la pista a unos asesinos, le promete al esclavo Django dejarlo en libertad si le ayuda a atraparlos. Terminado con éxito el trabajo, Django prefiere seguir al lado del alemán y ayudarle a capturar a los delincuentes más buscados del Sur. Se convierte así en un experto cazador de recompensas, pero su único objetivo es rescatar a su esposa Broomhilda, a la que perdió por culpa del tráfico de esclavos. La búsqueda llevará a Django y a Schultz hasta Calvin Candie, el malvado propietario de la plantación \"Candyland\". La presencia de ambos en los alrededores de la propiedad, despierta las sospechas de Stephen, el esclavo de confianza de Candie.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/fIxAE6BKfAzhPRYm7DdldBaYu5T.jpg",
+      "cast": [
+        "Jamie Foxx",
+        "Christoph Waltz",
+        "Leonardo DiCaprio",
+        "Kerry Washington",
+        "Samuel L. Jackson"
+      ],
+      "trailers": [
+        "uAsVRKDJgGo",
+        "CLofzNkIqAc"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P827",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "4d44c4c8-6a19-41dc-8d04-5fd4d08a4a22",
+      "type": "movie",
+      "name": "Catástrofe inminente",
+      "enName": "Earthfall",
+      "year": 2015,
+      "rating": 4.966,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Ciencia Ficción"
+      ],
+      "region": "Desconocido",
+      "language": "Español",
+      "description": "Un gran planeta errante ha arrojado a la Tierra fuera de su órbita. Lanzada por el espacio, la Tierra está causando una gran devastación. La única oportunidad de los supervivientes es que la fuerza del Sol recupere el control de la Tierra, pero aunque lo haga, la vida en el planera habrá cambiado para siempre.(FILMAFFINITY)",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/dCaPFrbKnAjfcz9fUIoX0slelbk.jpg",
+      "cast": [
+        "Joe Lando",
+        "Michelle Stafford",
+        "Diana Hopper",
+        "Denyse Tontz",
+        "Andrew Elvis Miller"
+      ],
+      "trailers": [
+        "9IcBaIHI03U"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P828",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "5a8e1a96-55ed-4c83-b36d-12129fcf4701",
+      "type": "movie",
+      "name": "Klara and the Sun",
+      "enName": "Klara and the Sun",
+      "year": 2026,
+      "rating": 6.4,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Ciencia Ficción",
+        "Drama"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Una niña robot, creada con el propósito de prevenir la soledad, se propone salvar a una familia de humanos con el corazón roto.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/3SqUP1VhwQJXMokXn346cR8Wi0a.jpg",
+      "cast": [
+        "Jenna Ortega",
+        "Amy Adams",
+        "Mia Tharia",
+        "Aran Murphy",
+        "Steve Buscemi"
+      ],
+      "trailers": [
+        "v-Gy7zfOqAg"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P829",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true
+      }
+    },
+    {
+      "id": "55505303-c4fa-4849-a6e2-42e7fd04f6a4",
+      "type": "movie",
+      "name": "La manzana podrida",
+      "enName": "Bad Apples",
+      "year": 2026,
+      "rating": 6.964,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia",
+        "Suspenso"
+      ],
+      "region": "Reino Unido",
+      "language": "Español",
+      "description": "Una maestra de primaria con dificultades empieza a tomar decisiones cuestionables después de que uno de sus alumnos resulta herido.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/qqxHpthIUuUQMOluPr8lGdetrxL.jpg",
+      "cast": [
+        "Saoirse Ronan",
+        "Eddie Waller",
+        "Nia Brown",
+        "Jacob Anderson",
+        "Rakie Ayola"
+      ],
+      "trailers": [
+        "J6Y075CoJbE"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P830",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "23e7a88e-33bf-45bd-942e-00a4a083dca5",
+      "type": "movie",
+      "name": "La Tormenta",
+      "enName": "Stormen",
+      "year": 2026,
+      "rating": 6,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "region": "Suecia",
+      "language": "Español",
+      "description": "Filip celebra sus 45 años invitando a su círculo de amigos a cenar en la lujosa finca que acaba de comprar junto a su mujer, situada en el norte de Suecia. Allí se desata una tormenta feroz e inesperada que deja a los invitados completamente atrapados en el interior.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/7hzCmg7a8nb2K3VQtm36E1YehnH.jpg",
+      "cast": [
+        "Gustaf Skarsgård",
+        "Aliette Opheim",
+        "Filip Berg",
+        "Josephine Bornebusch",
+        "Jonas Karlsson"
+      ],
+      "trailers": [
+        "v-CTuLSbm84"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P831",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "c61fba49-aade-4101-8f44-bd56f3ce9136",
+      "type": "movie",
+      "name": "Ray Guun",
+      "enName": "Ray Gunn",
+      "year": 2026,
+      "rating": 7.86,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Ciencia Ficción",
+        "Crimen",
+        "Misterio"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+      "cast": [
+        "Sam Rockwell",
+        "Scarlett Johansson",
+        "Tom Waits",
+        "Bobby Cannavale",
+        "Alan Tudyk"
+      ],
+      "trailers": [
+        "ZZzWGZgrsFY"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P832",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "3eb8b057-8ff4-4793-889f-ba4b0c07c420",
+      "type": "movie",
+      "name": "La última cena",
+      "enName": "Son Yemek",
+      "year": 2023,
+      "rating": 7.3,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "region": "Turquía",
+      "language": "Español",
+      "description": "Bekir está en una misión encubierta, y en su ruta de escape se cruza con una joven pianista, Sebahat. Este es el inicio de los sucesos que unirán sus destinos. Sebahat, años después, invita a sus cuatro vecinas a cenar. Ahí, las invitadas comienzan a escuchar la épica historia de amor de Sebahat, y el doloroso pasado de ella y Bekir resurge. Una relación amorosa que desafía al destino.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/gEnlXUpFG2dK8Roakyxcy69yphw.jpg",
+      "cast": [
+        "Öykü Karayel",
+        "Özcan Deniz",
+        "Nejat İşler",
+        "Helin Kandemir",
+        "Gonca Vuslateri"
+      ],
+      "trailers": [
+        "eIaINwEouCw"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P833",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "3292076f-c272-4508-8291-554f509d14bc",
+      "type": "movie",
+      "name": "The Cat in the Hat",
+      "enName": "El gato con sombrero",
+      "year": 2026,
+      "rating": 7.1,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Aventura",
+        "Comedia",
+        "Familiar",
+        "Fantasía"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
+      "cast": [
+        "Bill Hader",
+        "Xochitl Gomez",
+        "Tiago Martinez",
+        "Matt Berry",
+        "Quinta Brunson"
+      ],
+      "trailers": [
+        "bRMu8S6FQ9c"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P834",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "ce673f9a-a83e-4857-a734-0ef6cb822eb7",
+      "type": "movie",
+      "name": "The Gallerist",
+      "enName": "La Galerista",
+      "year": 2026,
+      "rating": 6,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Una galerista desesperada por triunfar hace pasar un cadáver por arte y convierte su exposición en una arriesgada apuesta por la fama.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/nUtibT5DJzOUOBbBHcVquRnmEqI.jpg",
+      "cast": [
+        "Natalie Portman",
+        "Jenna Ortega",
+        "Catherine Zeta-Jones",
+        "Zach Galifianakis",
+        "Charli xcx"
+      ],
+      "trailers": [
+        "8wd2h7egoHk"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P835",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "91cf54ee-4771-4ae2-a316-d4f940553a31",
+      "type": "movie",
+      "name": "The invite",
+      "enName": "La invitación",
+      "year": 2026,
+      "rating": 7.185,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Una pareja invita a los vecinos a su casa, lo que desencadena una velada llena de giros inesperados, revelando emociones profundamente reprimidas y una sexualidad inexplorada en esta historia que explora las complejidades de las relaciones de hoy en día.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/21JnfyCARiRkms9AZHtTXiZKbIj.jpg",
+      "cast": [
+        "Olivia Wilde",
+        "Seth Rogen",
+        "Penélope Cruz",
+        "Edward Norton"
+      ],
+      "trailers": [
+        "iXtNxFftmTk"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P836",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "10f4ec69-03c4-44c3-9324-7f9d2e0623f2",
+      "type": "movie",
+      "name": "Tre ciotole",
+      "enName": "Tres adioses",
+      "year": 2025,
+      "rating": 7.1,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "region": "Italia",
+      "language": "Español",
+      "description": "Marta y Antonio son una pareja que se separa tras lo que parece una discusión trivial. Marta (Alba Rohrwacher) reacciona a la ruptura encerrándose en sí misma. El único síntoma que no puede ignorar es su repentina falta de apetito. Mientras, Antonio (Elio Germano), un chef al alza, no consigue olvidarla a pesar de haber sido él quien terminó la relación.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/ooJChz3CumTevKFMd6fTETcmIm.jpg",
+      "cast": [
+        "Alba Rohrwacher",
+        "Elio Germano",
+        "Francesco Carril",
+        "Silvia D'Amico",
+        "Sarita Choudhury"
+      ],
+      "trailers": [
+        "xOkvUm3dz5s"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P837",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "5aabe5ad-953d-41d1-87e2-2ea0b0669987",
+      "type": "movie",
+      "name": "El Perfecto Asesino",
+      "enName": "El profesional (Léon)",
+      "year": 1994,
+      "rating": 8.3,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Drama"
+      ],
+      "region": "Francia",
+      "language": "Español",
+      "description": "Stan es un corrupto agente de la DEA cuya codicia le lleva a cometer asesinatos en las calles de Nueva York. El mortal juego del gato y el ratón empieza cuando se cruza en su camino un solitario hombre, llamado León. León es asesino a sueldo, un personaje indestructible e indocumentado, que sólo bebe leche y se ocupa de sus plantas. En medio se encuentra una huerfanita de 12 años, que no puede olvidar al hombre que asesinó a su familia.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/9Ztxqq9mAeGiXDkyqXJPaACUcbd.jpg",
+      "cast": [
+        "Jean Reno",
+        "Natalie Portman",
+        "Gary Oldman",
+        "Danny Aiello",
+        "Peter Appel"
+      ],
+      "trailers": [
+        "AjGr4tjEa5M"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P838",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "2046cc52-802e-48c6-835b-ee63d7884c4d",
+      "type": "movie",
+      "name": "Afterburn (Zona cero)",
+      "enName": "Afterburn",
+      "year": 2025,
+      "rating": 6.152,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Ciencia Ficción",
+        "Comedia"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Un grupo de cazadores de tesoros postapocalípticos busca reliquias antiguas en una Tierra que ha quedado casi medio destruida por una enorme erupción solar.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/soZdshVi2nQpCWqQkS8qumUNNqO.jpg",
+      "cast": [
+        "Dave Bautista",
+        "Ольга Куриленко",
+        "Kristofer Hivju",
+        "Samuel L. Jackson",
+        "Daniel Bernhardt"
+      ],
+      "trailers": [
+        "QeEPiSMsrBQ"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P839",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "0a8b7027-1942-4653-97cf-b2d3a9de45c0",
+      "type": "movie",
+      "name": "Mickey 17",
+      "enName": "Mickey 17",
+      "year": 2025,
+      "rating": 6.82,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Aventura",
+        "Ciencia Ficción",
+        "Comedia"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Mickey 17, un miembro de la tripulación 'expendable' (prescindible) enviado a un planeta helado para colonizarlo, se niega a dejar que su clon de reemplazo, Mickey 18, tome su lugar... Adaptación del libro original de Edward Ashton.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/iOKu6Hf5atv3DuXBS0jBF3OYYdu.jpg",
+      "cast": [
+        "Robert Pattinson",
+        "Naomi Ackie",
+        "Steven Yeun",
+        "Mark Ruffalo",
+        "Toni Collette"
+      ],
+      "trailers": [
+        "vzvAieKSWqA",
+        "g41RuHSCFjE"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P840",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "f05b6c0a-9ddf-408c-9bc0-cf185140fd00",
+      "type": "movie",
+      "name": "Refugio Mortal",
+      "enName": "Trap House",
+      "year": 2025,
+      "rating": 6.621,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspenso"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Un agente de la DEA y su compañero persiguen un peculiar grupo de ladrones: sus propios hijos adolescentes rebeldes, que han empezado a robar a un peligroso cártel, utilizando para ello las tácticas de sus padres y la información de alto secreto.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/p9zbrDpAKyj3jeemkyAoBmlo3KG.jpg",
+      "cast": [
+        "Dave Bautista",
+        "Jack Champion",
+        "Sophia Lillis",
+        "Whitney Peak",
+        "Bobby Cannavale"
+      ],
+      "trailers": [
+        "JQviJzLafcg"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P841",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "595fd3fb-15df-42a2-93e2-e78693cb2ad8",
+      "type": "movie",
+      "name": "La educación de Polly McClusky (Asiento Mortal)",
+      "enName": "She Rides Shotgun",
+      "year": 2025,
+      "rating": 7,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspenso"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Tras salir de prisión, Nate debe proteger a su hija Polly de una peligrosa banda que ha puesto precio a sus vidas. Juntos emprenden una huida violenta y desesperada por el desierto, mientras él le enseña a sobrevivir en un mundo brutal. En el camino, padre e hija forjan un profundo vínculo marcado por la redención y el crecimiento mutuo... Adaptación de la premiada novela de Jordan Harper.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/1ofdDh4ZHeFczYBKGYu4JEPuBsG.jpg",
+      "cast": [
+        "Taron Egerton",
+        "Ana Sophia Heger",
+        "Rob Yang",
+        "Odessa A'zion",
+        "David Lyons"
+      ],
+      "trailers": [
+        "xsxFOih7qAQ"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P842",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "0c947956-fc41-4ebe-9c41-a35facace4cb",
+      "type": "movie",
+      "name": "Ebenezer",
+      "enName": "Scrooge y los fantasmas de la Navidad",
+      "year": 2026,
+      "rating": 7.489,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia",
+        "Fantasía"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+      "cast": [
+        "Johnny Depp",
+        "Rupert Grint",
+        "Daisy Ridley",
+        "Ian McKellen",
+        "Andrea Riseborough"
+      ],
+      "trailers": [
+        "FBxm_O-ajrg"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P843",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "6060f205-f115-46fb-8fb1-5252eaeb1801",
+      "type": "movie",
+      "name": "Soldado fantasma",
+      "enName": "Ghost Soldier",
+      "year": 2026,
+      "rating": 7.555,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Suspenso"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/tqiST8qoz4XIYfCDrNskNzlDNq5.jpg",
+      "cast": [
+        "Jim Caviezel",
+        "Cameron Gayden",
+        "Olivia Thirlby",
+        "Shea Whigham",
+        "Beau Knapp"
+      ],
+      "trailers": [
+        "q158wKIBnmw"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P844",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "b59e9b15-4f32-485f-9009-5402f11baf30",
+      "type": "movie",
+      "name": "Érase una vez en… Hollywood",
+      "enName": "Once Upon a Time in... Hollywood",
+      "year": 2019,
+      "rating": 7.419,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Suspenso"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Los Angeles, 1969. La estrella de televisión Rick Dalton, un actor en horas bajas especializado en westerns, y el doble de acción Cliff Booth, su mejor amigo, tratan de sobrevivir a una industria cinematográfica en constante cambio. Dalton es vecino de la joven y prometedora actriz y modelo Sharon Tate, que acaba de casarse con el prestigioso director polaco Roman Polanski…",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Brad Pitt",
+        "Margot Robbie",
+        "Emile Hirsch",
+        "Margaret Qualley"
+      ],
+      "trailers": [
+        "_mUZobwljrc"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P845",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "3cec7e21-1607-41ef-a021-31199e1a5981",
+      "type": "movie",
+      "name": "La manzana podrida",
+      "enName": "Bad Apples",
+      "year": 2026,
+      "rating": 6.964,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia",
+        "Suspenso"
+      ],
+      "region": "Reino Unido",
+      "language": "Español",
+      "description": "Una maestra de primaria con dificultades empieza a tomar decisiones cuestionables después de que uno de sus alumnos resulta herido.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/qqxHpthIUuUQMOluPr8lGdetrxL.jpg",
+      "cast": [
+        "Saoirse Ronan",
+        "Eddie Waller",
+        "Nia Brown",
+        "Jacob Anderson",
+        "Rakie Ayola"
+      ],
+      "trailers": [
+        "J6Y075CoJbE"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P846",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "6009f9b2-716d-4f86-b3bb-d33ffb6dda8e",
+      "type": "movie",
+      "name": "La vida padre",
+      "enName": "La vida padre",
+      "year": 2022,
+      "rating": 6.1,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia"
+      ],
+      "region": "España",
+      "language": "Español",
+      "description": "Mikel, un joven y ambicioso chef, recibe la visita inesperada de su padre, desaparecido hace treinta años. En un momento crítico para el futuro de su restaurante, Mikel deberá hacerse cargo del alocado e imprevisible Juan, un verdadero huracán de vitalidad que pondrá a prueba todas sus ideas sobre la cocina y la vida.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/c2RlMz7xidPUgWP1U19EsThKHAE.jpg",
+      "cast": [
+        "Karra Elejalde",
+        "Enric Auquer",
+        "Megan Montaner",
+        "Lander Otaola",
+        "Maribel Salas"
+      ],
+      "trailers": [
+        "nJxcQmYeVg4"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P847",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "40a5dd97-79a8-4bd2-b178-fa0ed57b4fa5",
+      "type": "movie",
+      "name": "Las nuevas desventuras de Cliff Booth",
+      "enName": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": 2026,
+      "rating": 7.275,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/bu9aPZIKEvMbdGnFvC3XCMsC7JJ.jpg",
+      "cast": [
+        "Brad Pitt",
+        "Elizabeth Debicki",
+        "Scott Caan",
+        "Yahya Abdul-Mateen II",
+        "Carla Gugino"
+      ],
+      "trailers": [
+        "udYbVIzQMy0"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P848",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "cae4d161-9bf8-4862-bfe3-057a3268bc12",
+      "type": "movie",
+      "name": "Los 4 fantástico - Primeros pasos",
+      "enName": "The Fantastic 4: First Steps",
+      "year": 2025,
+      "rating": 6.91,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia Ficción"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "Con un mundo retrofuturista inspirado en los años 60 como telón de fondo, la Primera Familia de Marvel deberá hacer frente a su mayor desafío hasta la fecha. Obligados a buscar el equilibrio entre su papel de héroes y sus fuertes vínculos familiares, tendrán que defender la Tierra de un hambriento dios espacial llamado Galactus y su intrigante heraldo, Estela Plateada.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/ckfiXWGEMWrUP53cc6QyHijLlhl.jpg",
+      "cast": [
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Ebon Moss-Bachrach",
+        "Joseph Quinn",
+        "Ralph Ineson"
+      ],
+      "trailers": [
+        "L1lCRrgTOc4",
+        "eIMxEIbovz4",
+        "-c3DOvZ2uNY",
+        "ReCmyddOvKA",
+        "BV0pwHEkU_I",
+        "jeSvXT-FRYw",
+        "7K3e0xVBDQ8"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P849",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "daaea493-6584-4eb0-9491-4aef451326ce",
+      "type": "movie",
+      "name": "Miedo en las profundidades - (Terror en el río)",
+      "enName": "Fear Below",
+      "year": 2025,
+      "rating": 6.107,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Suspenso",
+        "Terror"
+      ],
+      "region": "Australia",
+      "language": "Español",
+      "description": "Australia, 1946. Cuando una banda de despiadados delincuentes pierde el oro robado al hundirse su coche en un río, recurren a un equipo de buceadores desesperados y sin suerte para recuperarlo. Lo que comienza como una misión de recuperación de alto riesgo se complica cuando los buceadores se encuentran con un feroz tiburón toro... pero los peligros en las profundidades del agua son sólo una fracción de los que les esperan arriba.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/yfEJL8bRjyNlqxiYHu1cY7tJN9t.jpg",
+      "cast": [
+        "Hermione Corfield",
+        "Jake Ryan",
+        "Josh McConville",
+        "Kevin Dee",
+        "Clayton Watson"
+      ],
+      "trailers": [
+        "RcmcNoJJopY"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P850",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "2699e793-139e-4b63-8028-0899dafd2f70",
+      "type": "movie",
+      "name": "Yo soy Rocky",
+      "enName": "I Play Rocky",
+      "year": 2026,
+      "rating": 8.2,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Drama",
+        "Histórico"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/n8Nfb2jIUCOIVHjF0u89TIQ5ZfY.jpg",
+      "cast": [
+        "Anthony Ippolito",
+        "AnnaSophia Robb",
+        "P.J. Byrne",
+        "Toby Kebbell",
+        "Jay Duplass"
+      ],
+      "trailers": [
+        "JtkPJREm_9o"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 1,
+      "code": "P851",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "ef706397-9e7c-44a8-a768-eb0f053b6f45",
+      "type": "series",
+      "name": "The Body",
+      "enName": "El cuerpo",
+      "year": 2026,
+      "rating": 8.1,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Drama",
+        "Misterio"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
+      "cast": [
+        "Kristina Bogic",
+        "Geena Meszaros",
+        "Sara Boustany",
+        "Jackson Kelly",
+        "Sofia Wylie"
+      ],
+      "trailers": [
+        "YXBe8bF-ZK0"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 8,
+      "code": "S176",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "04315c9f-747b-4125-a5b7-309f58b0e676",
+      "type": "series",
+      "name": "12 12 12",
+      "enName": "12 12 12",
+      "year": 2026,
+      "rating": 6.276,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Crimen",
+        "Drama"
+      ],
+      "region": "Hungria",
+      "language": "Español",
+      "description": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
+      "cast": [
+        "Anthony Mackie",
+        "Jamie Dornan",
+        "Jack Kesy",
+        "Agathe Rousselle",
+        "Sallie Harmsen"
+      ],
+      "trailers": [
+        "kKybdqyWVyU"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 8,
+      "code": "S177",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "2dc23438-5c89-4752-80de-a8c33f2a4d3f",
+      "type": "series",
+      "name": "Ted - La serie animada",
+      "enName": "ted: the animated series",
+      "year": 2026,
+      "rating": 6.7,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Animado",
+        "Comedia"
+      ],
+      "region": "Estados Unidos",
+      "language": "Español",
+      "description": "La historia retoma la trama doce años después del final de la última película: John y su amigo Ted son vecinos, ambos con sus propias familias y trabajos sin futuro», según la sinopsis oficial de la trama. Acompaña a estos dos adorables fumetas mientras se apoyan mutuamente en sus malas ideas sobre el matrimonio, la crianza de los hijos y los retos de la vida adulta",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/cm11fSVRhhx2IdTNwdzp1OD1W0x.jpg",
+      "cast": [
+        "Seth MacFarlane",
+        "Mark Wahlberg",
+        "Amanda Seyfried",
+        "Jessica Barth",
+        "Kyle Mooney"
+      ],
+      "trailers": [
+        "EA7q-8Zy1rA"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 16,
+      "code": "S178",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
+      }
+    },
+    {
+      "id": "4cdf4439-5983-41bc-9093-04c3156a7b17",
+      "type": "series",
+      "name": "El Eternauta",
+      "enName": "The Eternaut",
+      "year": 2025,
+      "rating": 7.4,
+      "sizeGb": 0,
+      "isPremiere": false,
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia Ficción",
+        "Drama",
+        "Fantasía"
+      ],
+      "region": "Argentina",
+      "language": "Español",
+      "description": "Una noche de verano en Buenos Aires, una misteriosa nevada mortal acaba con la mayor parte de la población y deja aisladas a miles de personas. Versión contemporánea basada en la novela gráfica homónima.",
+      "imageUrl": "https://image.tmdb.org/t/p/w500/9Krv5NvKa5a3Q3b1l2B3rP9Bj8E.jpg",
+      "cast": [
+        "Ricardo Darín",
+        "Carla Peterson",
+        "César Troncoso",
+        "Andrea Pietra",
+        "Ariel Staltari"
+      ],
+      "trailers": [
+        "f7SOVwT84KY"
+      ],
+      "seasons": [],
+      "seasonCount": 1,
+      "episodeCount": 6,
+      "code": "S179",
+      "metadata": {
+        "enriched": true,
+        "translated": true,
+        "genresEnriched": true,
+        "titlesChecked": true
       }
     }
   ]
